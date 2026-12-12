@@ -1,0 +1,85 @@
+.roomContainer {
+  position: fixed;
+  inset: var(--test-stand-height, 0px) 0 0;
+  width: 100%;
+  height: calc(100% - var(--test-stand-height, 0px));
+  height: calc(100dvh - var(--test-stand-height, 0px));
+  max-height: calc(100dvh - var(--test-stand-height, 0px));
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overscroll-behavior: none;
+  z-index: 100;
+}
+
+.deniedContainer {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: #F9FAFB;
+  box-sizing: border-box;
+}
+
+.deniedCard {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  max-width: 360px;
+  width: 100%;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.iconCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: 9999px;
+  background-color: #FEE2E2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.deniedTitle {
+  font-family: 'Onest', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.deniedText {
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: #6B7280;
+  margin-bottom: 24px;
+}
+
+.backBtn {
+  width: 100%;
+  height: 44px;
+  background-color: #161C19;
+  color: #FFFFFF;
+  border-radius: 9999px;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.backBtn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,310 @@
+.pickupSheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: var(--mobile-sheet-max-width, 430px);
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0px -8px 24px -14px rgba(11, 15, 13, 0.14), 0px -2px 6px -3px rgba(11, 15, 13, 0.07);
+  display: flex;
+  flex-direction: column;
+  z-index: 10005;
+  overflow: hidden;
+  will-change: transform;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  box-sizing: border-box;
+  animation: sheetSlideUp 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.20s cubic-bezier(0.16, 1, 0.3, 1) 0s;
+}
+
+.pickupSheetMinimized {
+  transform: translate3d(0, 100%, 0) !important;
+  pointer-events: none !important;
+  visibility: hidden;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.22s !important;
+}
+
+.pickupSheetExpanded .sheetBody {
+  max-height: 520px !important;
+}
+
+.pickupSheetDragging {
+  transition: none !important;
+}
+
+.pickupSheetDragging .sheetBody {
+  transition: none !important;
+}
+
+.pickupSheetDragging .howToFindSection {
+  transition: none !important;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+.handleArea {
+  width: 100%;
+  padding-top: 10px;
+  padding-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.handleBar {
+  width: 38px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: #E1E6E3;
+  pointer-events: none;
+}
+.sheetBody {
+  width: 100%;
+  max-height: 280px;
+  padding: 0 16px 8px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+  transition: max-height 0.20s cubic-bezier(0.16, 1, 0.3, 1) 0.08s, padding 0.20s cubic-bezier(0.16, 1, 0.3, 1) 0.08s;
+}
+
+.pickupSheetMinimized .sheetBody {
+  max-height: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  pointer-events: none !important;
+  transition: max-height 0.11s cubic-bezier(0.2, 0, 0.2, 1) 0s, padding 0.11s cubic-bezier(0.2, 0, 0.2, 1) 0s !important;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #161C19;
+  margin: 0 0 6px 0;
+  user-select: none;
+}
+.infoList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+}
+
+.infoIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #161C19;
+}
+
+.infoText {
+  flex: 1;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+}
+.scheduleRowWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 8px 0;
+}
+
+.scheduleRowWrapperOpen {
+  gap: 12px;
+}
+
+.infoRowBetween {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+}
+
+.infoRowLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.scheduleToggleBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #7A8580;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.scheduleToggleLabel {
+  color: #7A8580;
+}
+
+.scheduleChevron {
+  transition: transform 0.2s ease;
+}
+
+.scheduleChevronOpen {
+  transform: rotate(180deg);
+}
+
+.scheduleBody {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+}
+
+.scheduleItem {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.scheduleDay {
+  color: #7A8580;
+  white-space: nowrap;
+}
+
+.scheduleDots {
+  flex: 1;
+  margin: 0 4px 5px 4px;
+}
+
+.scheduleTime {
+  color: #161C19;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.howToFindSection {
+  overflow: hidden;
+}
+
+.howToFindInner {
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.howToFindTitle {
+  font-family: 'Onest', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  color: #161C19;
+  margin: 0;
+}
+
+.directionsRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.photosScroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+}
+
+.photosScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.photoThumbnail {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.photoImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sheetFooter {
+  width: 100%;
+  flex-shrink: 0;
+  padding: 8px 16px max(14px, env(safe-area-inset-bottom, 14px)) 16px;
+  box-sizing: border-box;
+}
+
+.actionButton {
+  width: 100%;
+  height: 48px;
+  background-color: #161C19;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 18px;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.actionButton:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}

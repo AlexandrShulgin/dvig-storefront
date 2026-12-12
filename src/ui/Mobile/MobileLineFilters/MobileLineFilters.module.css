@@ -1,0 +1,34 @@
+.mobileFilters {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  background-color: var(--white);
+  height: 125px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--gray-5);
+  line-height: 1.3;
+}
+
+.searchButton {
+  width: 100%;
+  height: 38px;
+  background-color: #1E40AF;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 400;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.searchButton:active {
+  background-color: #1e3a8a;
+}

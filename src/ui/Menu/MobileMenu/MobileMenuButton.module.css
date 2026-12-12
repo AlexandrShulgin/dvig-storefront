@@ -1,0 +1,54 @@
+.button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -4px;
+  left: 15px;
+  border-radius: 9999px;
+  padding: 0 4px;
+  min-width: 16px;
+  height: 16px;
+  box-shadow: 0 10px 24px -4px rgba(255, 59, 48, 0.2), 0 4px 10px 0 rgba(255, 59, 48, 0.28);
+  background: #FF3B30;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 11px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.envelopeBadge {
+  left: 17px;
+}
+
+.dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  background-color: #FF3B30;
+  border-radius: 9999px;
+  box-shadow: 0 10px 24px -4px rgba(255, 59, 48, 0.2), 0 4px 10px 0 rgba(255, 59, 48, 0.28);
+}

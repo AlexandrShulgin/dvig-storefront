@@ -1,0 +1,13 @@
+.pageWrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #F4F5F5;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+.page {
+  width: 100%;
+  max-width: 480px;
+}

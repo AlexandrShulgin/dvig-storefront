@@ -1,0 +1,154 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(11, 15, 13, 0.58);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 10px 16px 10px;
+  box-sizing: border-box;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.overlay.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modalWrapper {
+  width: 100%;
+  max-width: var(--mobile-sheet-max-width, 410px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modalWrapper.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+
+.closeButton {
+  width: 34px;
+  height: 34px;
+  border-radius: 28px;
+  background-color: #FFFFFF;
+  box-shadow: 0px 0px 3px rgba(11, 15, 13, 0.06), 0px 0px 12px rgba(11, 15, 13, 0.12);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  padding: 0;
+  outline: none;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.closeButton:active {
+  transform: scale(0.92);
+}
+
+.card {
+  width: 100%;
+  height: min(773px, calc(100vh - 100px));
+  background-color: #FFFFFF;
+  border-radius: 34px;
+  box-shadow: 0px 0px 3px rgba(11, 15, 13, 0.06), 0px 0px 12px rgba(11, 15, 13, 0.12);
+  padding: 28px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  touch-action: pan-y;
+}
+
+.barcodeRotateWrap {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  container-type: size;
+}
+
+.rotatedBarcode {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100cqh;
+  height: 100cqw;
+  transform: translate(-50%, -50%) rotate(90deg);
+  transform-origin: center center;
+}
+
+.barcodeImage {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.barcodeImage svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+}

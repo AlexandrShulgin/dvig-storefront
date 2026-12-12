@@ -1,0 +1,186 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.overlay.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modalWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modalWrapper.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+
+.topCloseBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0px 0px 3px rgba(11, 15, 13, 0.06), 0px 0px 12px rgba(11, 15, 13, 0.12);
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.topCloseBtn:hover {
+  background-color: #F4F5F5;
+}
+
+.topCloseBtn:active {
+  transform: scale(0.95);
+}
+
+.modalCard {
+  width: 430px;
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 24px 28px;
+  box-shadow: 0px 0px 6px -1px rgba(11, 15, 13, 0.06), 0px 0px 24px -8px rgba(11, 15, 13, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-sizing: border-box;
+  overflow: clip;
+  position: relative;
+}
+
+.headerBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.title {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+  word-break: break-word;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.textParagraph {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  margin: 0;
+  word-break: break-word;
+}
+
+.actionsBlock {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  width: 100%;
+}
+
+.submitBtn {
+  display: flex;
+  flex: 1 0 0;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 8px 28px;
+  border-radius: 14px;
+  background-color: #161C19;
+  color: #FFFFFF;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  box-sizing: border-box;
+}
+
+.submitBtn:hover {
+  background-color: #313936;
+}
+
+.submitBtn:active {
+  transform: scale(0.99);
+}

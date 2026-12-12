@@ -1,0 +1,163 @@
+.formContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  color: #161C19;
+  margin: 0;
+}
+
+.contentBody {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.inputsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.inputRow {
+  width: 100%;
+  height: 48px;
+  background-color: #EEF1F2;
+  border-radius: 16px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.inputRowError {
+  background-color: #FEEEEE;
+}
+
+.addressText {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  padding-right: 8px;
+}
+
+.addressPlaceholder {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #7A8580;
+  flex: 1;
+}
+
+.fieldLabel {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #7A8580;
+  flex-shrink: 0;
+}
+
+.errorText {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #F84343;
+  margin-top: 4px;
+  padding: 0 4px;
+}
+
+.twoColsRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+}
+
+.inputCol {
+  height: 48px;
+  background-color: #EEF1F2;
+  border-radius: 16px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.commentRow {
+  width: 100%;
+  height: 48px;
+  background-color: #EEF1F2;
+  border-radius: 16px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.inputField {
+  background: transparent;
+  border: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  outline: none;
+  width: 100%;
+  padding: 0;
+}
+
+.inputField::placeholder {
+  color: #7A8580;
+}
+
+.actionButton {
+  width: 100%;
+  height: 48px;
+  background-color: #161C19;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 18px;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.actionButton:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+.actionButtonDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

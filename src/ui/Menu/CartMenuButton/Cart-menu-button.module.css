@@ -1,0 +1,65 @@
+.cartMenuButton {
+  width: 47px;
+  height: 39px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3px;
+  cursor: pointer;
+  color: #161C1A;
+  transition: opacity 0.15s ease;
+}
+
+.cartMenuButton:hover {
+  opacity: 0.7;
+}
+
+.iconWrapper {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttonTitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 15px;
+  color: #161C1A;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cartCount {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  border-radius: 8px;
+  padding: 0 4px;
+  min-width: 16px;
+  height: 16px;
+  background: #ff4053;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartCountText {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 10px;
+  color: #fff;
+}

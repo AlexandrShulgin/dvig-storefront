@@ -1,0 +1,204 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  gap: 14px;
+  border-radius: 10px;
+}
+
+.shopHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 38px;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+.leftGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoWrapper {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background-color: #F4F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.logoFallback {
+  font-family: 'Onest', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #161c19;
+  user-select: none;
+}
+
+.onlineBadge {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #22c55e;
+  box-shadow: 0 0 0 1.75px #FFFFFF;
+  border-radius: 50%;
+  top: 0;
+  right: 0;
+
+  pointer-events: none;
+  z-index: 2;
+}
+
+.shopTitleCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.shopName {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #161c19;
+}
+
+.shopSub {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #5e686c;
+}
+
+.rightActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.circleBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background-color: #F4F5F5;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+  padding: 0;
+  color: #161C19;
+}
+
+.circleBtn:active {
+  background-color: #E2E8F0;
+}
+
+.phoneDisplay {
+  margin-top: -10px;
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  background-color: #F4F5F5;
+  border-radius: 12px;
+  width: fit-content;
+}
+
+.phoneLink {
+  font-size: 14px;
+  font-weight: 600;
+  color: #161C19;
+  text-decoration: none;
+}
+
+.metricsWrapper {
+  position: relative;
+  width: calc(100% + 16px);
+  margin-right: -16px;
+}
+
+.metricsScrollContainer {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  padding-right: 16px;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.metricsScrollContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.metricItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.metricLabelRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.metricIcon {
+  display: flex;
+  align-items: center;
+  color: #161C19;
+}
+
+.metricValBold {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #161c19;
+  white-space: nowrap;
+}
+
+.metricSub {
+  font-family: 'Onest', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #5e686c;
+  white-space: nowrap;
+}
+
+.metricsFadeLeft {
+  display: none !important;
+}
+
+.metricsFadeRight {
+  display: none !important;
+}
+
+.visible {
+  opacity: 1;
+}

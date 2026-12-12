@@ -1,0 +1,117 @@
+.card {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.titleCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.title {
+  font-family: var(--font-onest, 'Onest', sans-serif);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0;
+}
+
+.subtitle {
+  font-family: var(--font-onest, 'Onest', sans-serif);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #7A8580;
+  margin: 0;
+}
+
+.barcodeBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.barcodeImgWrap {
+  width: 100%;
+  height: 62px;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.barcodeImg {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+.barcodeImg svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.codeCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.codeNumber {
+  font-family: var(--font-onest, 'Onest', sans-serif);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #161C19;
+  margin: 0;
+}
+
+.codeLabel {
+  font-family: var(--font-onest, 'Onest', sans-serif);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #7A8580;
+  margin: 0;
+}
+
+.expandBtn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  outline: none;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.expandBtn:active {
+  transform: scale(0.92);
+}

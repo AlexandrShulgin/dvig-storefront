@@ -1,0 +1,167 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.title {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+}
+
+.box {
+  width: 660px;
+  background-color: #F4F5F5;
+  border-radius: 20px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+}
+
+.inputField {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #161C19;
+  border: none;
+  background: transparent;
+  width: 100%;
+  outline: none;
+  padding: 0;
+  margin: 0;
+}
+
+.inputField::placeholder {
+  color: #7A8580;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 14px;
+  position: relative;
+}
+
+.chipsWrapper {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.chipsTrack {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  width: 100%;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+.chipsTrackDragging {
+  cursor: grabbing !important;
+  scroll-behavior: auto !important;
+}
+
+.chipsTrackDragging .chip {
+  cursor: grabbing !important;
+}
+
+.chipsTrack::-webkit-scrollbar {
+  display: none;
+}
+
+.fadeMaskLeft {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 50px;
+  background: linear-gradient(to left, rgba(244, 245, 245, 0), rgba(244, 245, 245, 0.95));
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.2s ease;
+}
+
+.fadeMask {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 90px;
+  background: linear-gradient(to right, rgba(244, 245, 245, 0), rgba(244, 245, 245, 0.95));
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.2s ease;
+}
+
+.chip {
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E6E3;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+  user-select: none;
+  -webkit-user-select: none;
+  flex-shrink: 0;
+}
+
+.chip:hover:not(.chipActive) {
+  background-color: #303B34;
+  color: #FFFFFF;
+  border-color: #303B34;
+}
+
+.chipActive {
+  background-color: #303B34 !important;
+  color: #FFFFFF !important;
+  border-color: #303B34 !important;
+}
+
+.sendBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  z-index: 3;
+}
+
+.sendBtn:hover {
+  background-color: #E5EAEC;
+}
+
+.sendBtn:active {
+  transform: scale(0.95);
+}

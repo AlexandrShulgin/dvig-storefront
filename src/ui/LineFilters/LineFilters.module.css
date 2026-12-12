@@ -1,0 +1,76 @@
+.lineFilters {
+  width: 100%;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--gray-5);
+}
+
+.main {
+  height: 80px;
+  background-color: var(--white);
+  border-radius: 8px;
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+}
+
+.divider {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 400;
+  margin-left: 25px;
+}
+
+.searchDropdown1 {
+  max-width: 384px;
+  width: 100%;
+}
+
+.searchDropdown2 {
+  margin-left: 25px;
+  max-width: 267px;
+  width: 100%;
+}
+
+.searchDropdown3 {
+  margin-left: 15px;
+  max-width: 267px;
+  width: 100%;
+}
+
+.searchDropdown4 {
+  margin-left: 15px;
+  max-width: 267px;
+  width: 100%;
+}
+
+.button {
+  border-radius: 8px;
+  min-width: 95px;
+  height: 40px;
+  background-color: var(--orange-1);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--white);
+  margin-left: 15px;
+}
+
+.button:hover {
+  background-color: #FBBF24;
+}
+
+.searchText {
+  font-weight: 500;
+  font-size: 16px;
+  color: #111827;
+  white-space: nowrap;
+  margin-bottom: 2px;
+}

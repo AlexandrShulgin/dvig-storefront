@@ -1,0 +1,85 @@
+.topBar {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top, 16px));
+  left: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 50;
+  pointer-events: auto;
+}
+
+.closeButton {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  min-height: 34px;
+  background: #FFFFFF;
+  border-radius: 9999px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0px 0px 24px -8px rgba(11, 15, 13, 0.12), 0px 0px 6px -1px rgba(11, 15, 13, 0.06);
+  color: #161C19;
+  padding: 0;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.closeButton:active {
+  transform: scale(0.92);
+  opacity: 0.8;
+}
+
+.toggleContainer {
+  flex: 1;
+  height: 48px;
+  background: rgba(238, 241, 242, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 9999px;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.toggleTab {
+  flex: 1;
+  height: 42px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #7A8580;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.toggleTabActive {
+  background: #FFFFFF;
+  color: #161C19;
+  border-color: rgba(255, 255, 255, 0.72);
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.04), 0px 3px 1px rgba(0, 0, 0, 0.02);
+}
+
+.toggleTab:disabled,
+.toggleTabDisabled {
+  color: #AEB8BC;
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}

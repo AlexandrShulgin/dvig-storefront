@@ -1,0 +1,197 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(11, 15, 13, 0.96);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  animation: fadeIn 0.2s ease-out;
+  overscroll-behavior: contain;
+  touch-action: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top, 16px));
+  left: max(16px, env(safe-area-inset-left, 16px));
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 100;
+  color: #FFFFFF;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  pointer-events: auto;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.closeButton:active {
+  opacity: 0.7;
+  transform: scale(0.95);
+}
+
+.swiperContainer {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: pan-y pinch-zoom;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.swiper :global(.swiper-wrapper) {
+  will-change: transform;
+}
+
+.swiper :global(.swiper-slide) {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  will-change: transform;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageSlideContainer,
+.zoomContainer {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding-top: max(64px, env(safe-area-inset-top, 64px));
+  padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+  touch-action: pan-y pinch-zoom;
+}
+
+.imageSlideContainerNoThumbs,
+.zoomContainerNoThumbs {
+  padding-bottom: max(24px, env(safe-area-inset-bottom, 24px));
+}
+
+.mainImage {
+  width: 100%;
+  max-width: 100vw;
+  max-height: 100%;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  pointer-events: auto;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.thumbnailsWrapper {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  height: 82px;
+  display: flex;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.thumbnailsList {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0 auto;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  pointer-events: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  touch-action: pan-x;
+  overscroll-behavior: contain;
+}
+
+.thumbnailsList::-webkit-scrollbar {
+  display: none;
+}
+
+.thumbItem {
+  width: 68px;
+  height: 68px;
+  min-width: 68px;
+  min-height: 68px;
+  background-color: #F4F5F5;
+  border-radius: 0;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0;
+  flex-shrink: 0;
+  opacity: 1;
+  -webkit-tap-highlight-color: transparent;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+
+.thumbItem:first-child {
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.thumbItem:last-child {
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.thumbItemActive {
+  width: 82px;
+  height: 82px;
+  min-width: 82px;
+  min-height: 82px;
+  z-index: 2;
+}
+
+.thumbImage {
+  object-fit: contain;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,356 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(11, 15, 13, 0.34);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.backdrop.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modalWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modalWrapper.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+.closeButton {
+  width: 34px;
+  height: 34px;
+  border-radius: 28px;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 18px;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+  user-select: none;
+}
+
+.closeButton:hover {
+  background-color: #F4F5F5;
+}
+
+.closeButton:active {
+  transform: scale(0.94);
+}
+
+.modalCard {
+  width: 520px;
+  height: 730px;
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 24px 28px;
+  box-sizing: border-box;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0 0 24px 0;
+  padding: 0;
+}
+
+.contentWrapper {
+  width: 464px;
+  height: 626px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.searchWrapper {
+  width: 464px;
+  height: 44px;
+  min-height: 44px;
+  background-color: #EEF1F2;
+  border-radius: 14px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+  cursor: text;
+  transition: background-color 0.15s ease;
+}
+
+.searchIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  padding: 0;
+}
+
+.searchInput::placeholder {
+  color: #7A8580;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.clearButton {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  transition: opacity 0.15s ease;
+}
+
+.clearButton:hover {
+  opacity: 0.8;
+}
+
+.listContainer {
+  width: 464px;
+  height: 572px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: #E1E6E3 transparent;
+}
+
+.listContainer::-webkit-scrollbar {
+  width: 4px;
+}
+
+.listContainer::-webkit-scrollbar-thumb {
+  background-color: #E1E6E3;
+  border-radius: 4px;
+}
+
+.popularItem {
+  width: 464px;
+  height: 44px;
+  min-height: 44px;
+  border-radius: 14px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  box-sizing: border-box;
+  border: none;
+  background: transparent;
+  text-align: left;
+}
+
+.popularItem:hover {
+  background-color: #F4F5F5;
+}
+
+.searchItem {
+  width: 464px;
+  height: 64px;
+  min-height: 64px;
+  border-radius: 16px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  box-sizing: border-box;
+  border: none;
+  background: transparent;
+  text-align: left;
+}
+
+.searchItem:hover {
+  background-color: #F4F5F5;
+}
+
+.itemCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.itemCityName {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.highlight {
+  font-weight: 700;
+  color: #161C19;
+}
+
+.itemRegionName {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #7A8580;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.itemArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.searchItem:hover .itemArrow {
+  opacity: 1;
+}
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  color: #7A8580;
+}
+.skeletonItem {
+  width: 464px;
+  height: 44px;
+  min-height: 44px;
+  border-radius: 14px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.skeletonItemSearch {
+  width: 464px;
+  height: 64px;
+  min-height: 64px;
+  border-radius: 16px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.skeletonBar {
+  height: 16px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #F0F2F3 25%, #E4E7E9 50%, #F0F2F3 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

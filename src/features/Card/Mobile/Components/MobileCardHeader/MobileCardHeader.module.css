@@ -1,0 +1,71 @@
+.header {
+  position: fixed;
+  top: calc(14px + var(--test-stand-height, 0px));
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 44px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.pillContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 86px;
+  height: 42px;
+  border-radius: 9999px;
+  padding: 10px 12px;
+  box-shadow: 0 0 24px -6px rgba(11, 15, 13, 0.18), 0 0 8px -1px rgba(11, 15, 13, 0.10);
+  background: rgba(255, 255, 255, 0.96);
+  box-sizing: border-box;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.iconBtn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #161C19;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.15s ease;
+}
+
+.iconBtn:active {
+  transform: scale(0.9);
+}
+
+.active {
+  color: #FF3B30;
+}
+
+.favIconClick {
+  animation: favClickScale 0.35s ease-out;
+}
+
+@keyframes favClickScale {
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@media (min-width: 1025px) {
+  .header { position: absolute; top: 14px; }
+}

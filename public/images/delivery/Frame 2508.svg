@@ -1,0 +1,67 @@
+<svg viewBox="0 0 78 101" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78.000000" height="101.000000" fill="none" customFrame="#000000">
+	<defs>
+		<g id="pixso_custom_effect_3">
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(11,15,13)" fill-opacity="0.119999997" effectType="dropShadow" stdDeviation="24" radius="-8" />
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(11,15,13)" fill-opacity="0.0599999987" effectType="dropShadow" stdDeviation="6" radius="-1" />
+		</g>
+		<filter id="filter_3" width="78.000000" height="88.000000" x="0.000000" y="0.000000" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_3)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feOffset dx="-0.000000" dy="-0.000000" in="SourceAlpha" />
+			<feMorphology radius="8" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="8" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0588235 0 0 0 0 0.0509804 0 0 0 0.12 0 " />
+			<feBlend result="effect_dropShadow_1" in2="BackgroundImageFix" mode="normal" />
+			<feOffset dx="-0.000000" dy="-0.000000" in="SourceAlpha" />
+			<feMorphology radius="1" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="2" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0588235 0 0 0 0 0.0509804 0 0 0 0.06 0 " />
+			<feBlend result="effect_dropShadow_2" in2="effect_dropShadow_1" mode="normal" />
+			<feBlend result="shape" in="SourceGraphic" in2="effect_dropShadow_2" mode="normal" />
+		</filter>
+		<clipPath id="clipPath_18">
+			<rect width="40.000000" height="50.000000" x="19.000000" y="19.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<g id="pixso_custom_effect_4">
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(11,15,13)" fill-opacity="0.119999997" effectType="dropShadow" stdDeviation="24" radius="-8" />
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(11,15,13)" fill-opacity="0.0599999987" effectType="dropShadow" stdDeviation="6" radius="-1" />
+		</g>
+		<filter id="filter_4" width="40.000000" height="40.000000" x="19.000000" y="61.000000" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_4)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="-0.000000" dy="-0.000000" in="hardAlpha" />
+			<feMorphology radius="8" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="8" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="out" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0588235 0 0 0 0 0.0509804 0 0 0 0.12 0 " />
+			<feBlend result="effect_dropShadow_1" in2="BackgroundImageFix" mode="normal" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="-0.000000" dy="-0.000000" in="hardAlpha" />
+			<feMorphology radius="1" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="2" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="out" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0588235 0 0 0 0 0.0509804 0 0 0 0.06 0 " />
+			<feBlend result="effect_dropShadow_2" in2="effect_dropShadow_1" mode="normal" />
+			<feBlend result="shape" in="SourceGraphic" in2="effect_dropShadow_2" mode="normal" />
+		</filter>
+		<clipPath id="clipPath_19">
+			<rect width="8.000000" height="8.000000" x="35.000000" y="77.000000" rx="4.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="Frame 2508" width="40.000000" height="64.000000" x="19.000000" y="19.000000" />
+	<g id="location-pin 1" filter="url(#filter_3)" customFrame="url(#clipPath_18)">
+		<rect id="location-pin 1" width="40.000000" height="50.000000" x="19.000000" y="19.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+		<path id="Vector" d="M39 19C44.3043 19 49.3914 21.1071 53.1421 24.8579C56.8929 28.6086 59 33.6957 59 39C59 41.9205 58.3604 44.8055 57.1262 47.4524C55.8919 50.0992 54.093 52.4436 51.8558 54.3209C46.7211 58.6293 43.0628 63.4416 40.4577 68.1413C40.3135 68.4015 40.1022 68.6184 39.8459 68.7694C39.5896 68.9204 39.2975 69 39 69C38.7025 69 38.4104 68.9204 38.1541 68.7694C37.8978 68.6184 37.6865 68.4015 37.5423 68.1413C34.9372 63.4416 31.2789 58.6293 26.1442 54.3209C23.907 52.4436 22.1081 50.0992 20.8738 47.4524C19.6396 44.8055 19 41.9205 19 39C19 33.6957 21.1071 28.6086 24.8579 24.8579C28.6086 21.1071 33.6957 19 39 19ZM47.3333 39C47.3333 36.7899 46.4554 34.6702 44.8926 33.1074C43.3298 31.5446 41.2101 30.6667 39 30.6667C36.7899 30.6667 34.6702 31.5446 33.1074 33.1074C31.5446 34.6702 30.6667 36.7899 30.6667 39C30.6667 41.2101 31.5446 43.3298 33.1074 44.8926C34.6702 46.4554 36.7899 47.3333 39 47.3333C41.2101 47.3333 43.3298 46.4554 44.8926 44.8926C46.4554 43.3298 47.3333 41.2101 47.3333 39Z" fill="rgb(255,59,48)" fill-rule="evenodd" />
+		<path id="Vector" d="M39 16Q43.7635 16 47.8293 17.6841Q51.8952 19.3683 55.2635 22.7365Q58.6317 26.1048 60.3159 30.1707Q62 34.2365 62 39Q62 41.5494 61.4613 43.9794Q60.9226 46.4095 59.8451 48.7202Q58.7677 51.0308 57.2525 53.0054Q55.7372 54.9802 53.7841 56.619Q50.373 59.4813 47.6159 62.875Q45.0698 66.0088 43.0816 69.5958C42.6703 70.3376 42.0993 70.9238 41.3685 71.3543C40.6377 71.7848 39.8482 72 39 72C38.1518 72 37.3623 71.7848 36.6315 71.3543Q36.0834 71.0314 35.6551 70.5918Q35.2269 70.1522 34.9184 69.5958Q32.9302 66.0089 30.3843 62.8751Q27.6271 59.4814 24.2159 56.619Q22.2629 54.9802 20.7476 53.0055Q19.2324 51.0308 18.1549 48.7202Q17.0775 46.4096 16.5387 43.9796Q16 41.5495 16 39Q16 34.2365 17.6841 30.1707Q19.3683 26.1048 22.7365 22.7365Q26.1048 19.3683 30.1707 17.6841Q34.2365 16 39 16ZM53.1421 24.8579C49.3914 21.1071 44.3043 19 39 19C33.6957 19 28.6086 21.1071 24.8579 24.8579C21.1071 28.6086 19 33.6957 19 39C19 41.9205 19.6396 44.8055 20.8738 47.4524C22.1081 50.0992 23.907 52.4436 26.1442 54.3209C31.2789 58.6293 34.9372 63.4416 37.5423 68.1413C37.6865 68.4015 37.8978 68.6184 38.1541 68.7694C38.4104 68.9204 38.7025 69 39 69C39.2975 69 39.5896 68.9204 39.8459 68.7694C40.1022 68.6184 40.3135 68.4015 40.4577 68.1413C43.0628 63.4416 46.7211 58.6293 51.8558 54.3209C54.093 52.4436 55.8919 50.0992 57.1262 47.4524C58.3604 44.8055 59 41.9205 59 39C59 33.6957 56.8929 28.6086 53.1421 24.8579ZM44.8926 33.1074C46.4554 34.6702 47.3333 36.7899 47.3333 39C47.3333 41.2101 46.4554 43.3298 44.8926 44.8926C43.3298 46.4554 41.2101 47.3333 39 47.3333C36.7899 47.3333 34.6702 46.4554 33.1074 44.8926C31.5446 43.3298 30.6667 41.2101 30.6667 39C30.6667 36.7899 31.5446 34.6702 33.1074 33.1074C34.6702 31.5446 36.7899 30.6667 39 30.6667C41.2101 30.6667 43.3298 31.5446 44.8926 33.1074ZM44.3333 39Q44.3333 37.8954 43.9428 36.9526Q43.5523 36.0098 42.7712 35.2288Q41.9902 34.4477 41.0474 34.0572Q40.1046 33.6667 39 33.6667Q37.8954 33.6667 36.9526 34.0572Q36.0098 34.4477 35.2288 35.2288Q34.4477 36.0098 34.0572 36.9526L34.0572 36.9526Q33.6667 37.8954 33.6667 39Q33.6667 40.1046 34.0572 41.0474Q34.4477 41.9902 35.2288 42.7712Q36.0098 43.5523 36.9526 43.9428L36.9526 43.9428Q37.8954 44.3333 39 44.3333Q40.1046 44.3333 41.0474 43.9428Q41.9902 43.5523 42.7712 42.7712Q43.5523 41.9902 43.9428 41.0474Q44.3333 40.1046 44.3333 39Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+	</g>
+	<g filter="url(#filter_4)">
+		<g id="Frame 2493" clip-path="url(#clipPath_19)" customFrame="url(#clipPath_19)">
+			<rect id="Frame 2493" width="4.000000" height="4.000000" x="37.000000" y="79.000000" rx="2.000000" fill="rgb(255,59,48)" />
+			<rect id="Frame 2493" width="6.000000" height="6.000000" x="36.000000" y="78.000000" rx="3.000000" stroke="rgb(255,255,255)" stroke-width="2.000000" />
+		</g>
+		<rect id="Frame 2493" width="6.000000" height="6.000000" x="36.000000" y="78.000000" rx="3.000000" stroke="rgb(255,255,255)" stroke-width="2.000000" data-pixso-skip-parse="true" />
+	</g>
+</svg>

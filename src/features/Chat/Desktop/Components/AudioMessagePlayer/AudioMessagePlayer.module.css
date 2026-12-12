@@ -1,0 +1,107 @@
+.playerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 147px;
+  max-width: 333px;
+  padding: 4px 0;
+  box-sizing: border-box;
+  user-select: none;
+  transition: width 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (max-width: 768px) {
+  .playerContainer {
+    max-width: calc(100vw - 110px);
+  }
+}
+
+.controlsRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.playPauseBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background-color: #34C759;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  flex-shrink: 0;
+  transition: opacity 0.15s ease;
+}
+
+.fromMeBtn {
+  background-color: #34C759;
+}
+
+.toMeBtn {
+  background-color: #007AFF;
+}
+
+.playPauseBtn:hover {
+  opacity: 0.88;
+}
+
+.waveformContainer {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-grow: 1;
+  height: 24px;
+  cursor: pointer;
+  position: relative;
+}
+
+.waveformBar {
+  width: 2.5px;
+  border-radius: 2px;
+  background-color: #B2B9B6;
+  transition: background-color 0.1s ease, height 0.15s ease;
+  flex-shrink: 0;
+}
+
+.waveformBarPlayed {
+  background-color: #161C19 !important;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-left: 54px;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+  font-size: 13px;
+  line-height: 16px;
+  color: #7A8580;
+}
+
+.timer {
+  font-family: var(--font-family);
+  font-size: 13px;
+  line-height: 16px;
+  color: #7A8580;
+  font-weight: 400;
+}
+
+.metaRight {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #7A8580;
+}
+
+.checkIcon {
+  width: 16px;
+  height: 16px;
+}

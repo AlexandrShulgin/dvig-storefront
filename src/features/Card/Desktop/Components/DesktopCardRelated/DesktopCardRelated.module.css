@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 1440px;
+  margin-top: 40px;
+}
+
+.title {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  width: 100%;
+}

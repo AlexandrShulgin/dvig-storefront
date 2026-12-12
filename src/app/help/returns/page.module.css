@@ -1,0 +1,29 @@
+.content {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+  line-height: 1.6;
+}
+
+.content a {
+  text-decoration: underline;
+}
+
+.content h1,
+.content h2 {
+  margin-top: 20px;
+}
+
+.content h1 {
+  font-size: 28px;
+}
+
+.content h2 {
+  font-size: 20px;
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+  .content a:hover {
+    color: var(--text-hover-color);
+  }
+}

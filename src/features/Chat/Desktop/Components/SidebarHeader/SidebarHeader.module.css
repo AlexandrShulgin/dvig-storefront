@@ -1,0 +1,154 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 0 20px;
+  gap: 14px;
+  background-color: #FFFFFF;
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 36px;
+  width: 390px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-onest), sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: #161C19;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.actionButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #161C19;
+  transition: background-color 0.15s ease;
+  padding: 0;
+}
+
+.actionButton:hover {
+  background-color: #EEF1F2;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  height: 42px;
+  width: 390px;
+  padding: 0 16px;
+  border-radius: 9999px;
+  background-color: #EEF1F2;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.searchIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #7A8580;
+}
+
+.searchInput {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-family: var(--font-onest), sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #161C19;
+  padding: 0;
+}
+
+.searchInput::placeholder {
+  color: #7A8580;
+}
+
+.clearButton {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7A8580;
+  flex-shrink: 0;
+}
+
+.chipsContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  width: 390px;
+}
+
+.chip {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 9999px;
+  border: 1px solid #E1E6E3;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.15s ease;
+  color: #161C19;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  box-sizing: border-box;
+}
+
+.chip:hover {
+  background-color: #F7F8F8;
+}
+
+.chipActive {
+  background-color: #161C19;
+  color: #FFFFFF;
+  border-color: #161C19;
+}
+
+.chipActive:hover {
+  background-color: #272F2B;
+  border-color: #272F2B;
+}
+
+.chipIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

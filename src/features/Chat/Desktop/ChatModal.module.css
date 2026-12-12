@@ -1,0 +1,60 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(11, 15, 13, 0.58);
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  max-height: calc(100vh - 40px);
+}
+
+.closeButton {
+  width: 34px;
+  height: 34px;
+  border-radius: 28px;
+  background: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  margin-bottom: 18px;
+  flex-shrink: 0;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  padding: 0;
+}
+
+.closeButton:hover {
+  background-color: #F6F7F7;
+  transform: scale(1.04);
+}
+
+.closeButton:active {
+  transform: scale(0.96);
+}
+
+.modal {
+  width: 1236px;
+  max-width: calc(100vw - 48px);
+  height: min(1164px, calc(100vh - 100px));
+  background: #FFFFFF;
+  border-radius: 20px;
+  display: flex !important;
+  flex-direction: row !important;
+  overflow: hidden;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  position: relative;
+}

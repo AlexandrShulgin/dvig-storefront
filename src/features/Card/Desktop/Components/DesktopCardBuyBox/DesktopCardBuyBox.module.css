@@ -1,0 +1,278 @@
+.container {
+  width: 380px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(22, 28, 25, 0.09), 0 0 5px rgba(22, 28, 25, 0.03);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+}
+
+.price {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 36px;
+  color: #161C19;
+  margin: 0;
+}
+
+.actionsGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.buttonsRow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+}
+
+.cartButton {
+  flex: 1;
+  height: 48px;
+  background-color: #161C19;
+  color: #FFFFFF;
+  border-radius: 14px;
+  border: none;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.cartButton:hover:not(:disabled) {
+  background-color: #303B34;
+}
+
+.inCartButton {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  background-color: #34C759;
+  color: #FFFFFF;
+  border-radius: 14px;
+  border: none;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.inCartButton:hover {
+  background-color: #2FB350;
+}
+
+.stepperContainer {
+  width: 120px;
+  height: 48px;
+  background-color: #EEF1F2;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.stepperBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.stepperBtn:hover {
+  background-color: rgba(22, 28, 25, 0.08);
+}
+
+.stepperValue {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  color: #161C19;
+  user-select: none;
+}
+
+.chatButton {
+  flex: 1;
+  height: 48px;
+  background-color: #EEF1F2;
+  color: #161C19;
+  border-radius: 14px;
+  border: none;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.chatButton:hover {
+  background-color: #E5EAEC;
+}
+
+.deliveryList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.deliveryRow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  user-select: none;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.deliveryRow:hover .deliveryTitle {
+  color: #007AFF;
+}
+
+.deliveryDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background-color: #22C55E;
+  flex-shrink: 0;
+}
+
+.deliveryTitle {
+  font-weight: 400;
+  color: #161C19;
+  transition: color 0.15s ease;
+}
+
+.deliverySubtitle {
+  font-weight: 400;
+  color: #5E686C;
+}
+
+.returnTab {
+  width: 100%;
+  height: 56px;
+  background-color: #F4F5F5;
+  border-radius: 0 0 20px 20px;
+  margin-top: -16px;
+  padding: 16px 18px 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  z-index: 1;
+}
+
+.returnTab:hover {
+  background-color: #ECEEEE;
+}
+
+.returnTab:hover .returnText {
+  color: #007AFF;
+}
+
+.returnTab:hover svg path {
+  stroke: #007AFF;
+}
+
+.returnLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.returnText {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #5E686C;
+  margin: 0;
+}
+
+.outOfStockTitle {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 27px;
+  color: #7A8580;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.findSimilarButton {
+  width: 100%;
+  height: 48px;
+  background-color: #EEF1F2;
+  border-radius: 14px;
+  border: none;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  color: #161C19;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 28px;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  box-sizing: border-box;
+}
+
+.findSimilarButton:hover {
+  background-color: #E2E6E8;
+}
+
+.findSimilarButton:active {
+  transform: scale(0.99);
+}

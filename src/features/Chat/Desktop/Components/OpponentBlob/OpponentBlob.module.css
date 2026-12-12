@@ -1,0 +1,249 @@
+.wrapper {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.blobContainer {
+  position: relative;
+  width: fit-content;
+}
+
+.blobContainer:hover :global(.swipe-indicator) {
+  opacity: 1;
+  visibility: visible;
+}
+
+.container {
+  position: relative;
+  max-width: 486px;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  padding: 8px 14px;
+  min-width: 60px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 2px 0 rgba(11, 15, 13, 0.06);
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 361px;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+.text {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: pre-wrap;
+  display: block;
+}
+
+.singleEmojiContainer {
+  position: relative !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+  min-width: auto !important;
+  width: 70px !important;
+  height: 92px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 4px !important;
+}
+
+.singleEmoji {
+  width: 70px;
+  height: 70px;
+  font-size: 58px;
+  line-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  user-select: none;
+}
+
+.singleEmojiBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: rgba(11, 15, 13, 0.74);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 0 6px;
+  border-radius: 9999px;
+  box-shadow: 0 1px 3px -1px rgba(11, 15, 13, 0.18);
+  height: 18px;
+  box-sizing: border-box;
+}
+
+.singleEmojiBadge .time {
+  font-family: 'Onest', sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.bigEmoji {
+  font-size: 52px;
+  line-height: 56px;
+  display: inline-block;
+  padding-right: 18px;
+}
+
+.bigEmojiContainer {
+  position: relative !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  min-width: auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-end !important;
+}
+
+.emojiGlassBadge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: rgba(11, 15, 13, 0.74);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 0 6px;
+  border-radius: 9999px;
+  box-shadow: 0 1px 3px -1px rgba(11, 15, 13, 0.18);
+  height: 18px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+.emojiGlassBadge .time {
+  font-family: 'Onest', sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  float: right;
+  margin-top: 4px;
+  margin-left: 8px;
+  position: relative;
+  bottom: -5px;
+}
+
+.time {
+  font-family: 'Onest', sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 16px;
+  color: #7A8580;
+}
+
+.attachmentsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.imageGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 100%;
+  margin-bottom: 4px;
+}
+
+.imageAttachment {
+  max-width: 100%;
+  max-height: 280px;
+  border-radius: 12px;
+  object-fit: cover;
+  cursor: pointer;
+  display: block;
+}
+
+.fileCard {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: rgba(22, 28, 25, 0.06);
+  border-radius: 12px;
+  text-decoration: none;
+  color: #161C19;
+  max-width: 100%;
+  box-sizing: border-box;
+  transition: background 0.15s ease;
+}
+
+.fileCard:hover {
+  background: rgba(22, 28, 25, 0.1);
+}
+
+.fileIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background-color: #007AFF;
+  flex-shrink: 0;
+}
+
+.fileMeta {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fileName {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fileSize {
+  font-size: 11px;
+  color: #7A8580;
+  margin-top: 2px;
+}
+
+.metaOverlay {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 4px;
+  width: 100%;
+}

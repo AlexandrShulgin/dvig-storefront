@@ -1,0 +1,40 @@
+{
+  "name": "dvig-independent-catalog",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-07-01",
+  "vars": {
+    "CATALOG_DEMO_MODE": "true",
+    "DEMO_PHONE_AUTH": "true"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHAT_CONNECTIONS",
+        "class_name": "ChatConnection"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "chat-v1",
+      "new_sqlite_classes": [
+        "ChatConnection"
+      ]
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "CATALOG",
+      "database_name": "dvig-independent-catalog",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

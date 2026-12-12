@@ -1,0 +1,466 @@
+.itemContainer {
+  position: relative;
+  width: calc(100% + 16px);
+  margin-left: -16px;
+  padding-left: 16px;
+  box-sizing: border-box;
+  background-color: transparent;
+}
+
+.itemWrapper {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  position: relative;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+}
+
+.itemWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.itemContent {
+  display: flex;
+  gap: 14px;
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  background-color: #FFFFFF;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  cursor: pointer;
+}
+.imageBox {
+  width: 110px;
+  height: 110px;
+  position: relative;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.imageInner {
+  width: 110px;
+  height: 110px;
+  border-radius: 20px;
+  background-color: #F4F5F5;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.productImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.productImgOutOfStock {
+  opacity: 0.44;
+}
+
+.cameraIconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+.imageCheckboxWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  box-sizing: border-box;
+}
+
+.customCheckbox {
+  width: 22px;
+  height: 22px;
+  border-radius: 8px;
+  background-color: #F4F5F5;
+  border: 1px solid #E1E6E3;
+  box-shadow: 0 0 0 3px #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  user-select: none;
+}
+
+.customCheckboxChecked {
+  background-color: #161C19;
+  border-color: #161C19;
+}
+
+.customCheckboxDisabled {
+  cursor: default;
+  opacity: 0.8;
+}
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.topDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.price {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0;
+}
+
+.brandArticleRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  line-height: 16px;
+}
+
+.brandName {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #161C19;
+}
+
+.brandChevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4px;
+  height: 6px;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.markingCode {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #161C19;
+}
+
+.title {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0;
+}
+
+.outOfStockText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #5E686C;
+  margin-top: 2px;
+}
+
+.warningText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #FF3B30;
+  margin-top: 2px;
+}
+
+.deliveryRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.deliveryDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.deliveryDotGreen {
+  background-color: #00A97A;
+}
+
+.deliveryDotGrey {
+  background-color: #5E686C;
+}
+
+.deliveryText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deliveryPrefix {
+  color: #5E686C;
+  font-weight: 500;
+}
+
+.deliveryTime {
+  color: #161C19;
+  font-weight: 600;
+}
+.actionsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  width: 100%;
+}
+
+.stepper {
+  flex: 1;
+  height: 34px;
+  border-radius: 12px;
+  background-color: #EEF1F2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+.stepperBtn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  color: #161C19;
+}
+
+.stepperBtn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.stepperQty {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  user-select: none;
+}
+
+.stepperQtyZero {
+  color: #7A8580;
+}
+
+.buyBtn {
+  flex: 1;
+  height: 34px;
+  border-radius: 12px;
+  background-color: #EEF1F2;
+  border: none;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 16px;
+  transition: opacity 0.15s ease;
+}
+
+.buyBtn:active {
+  opacity: 0.8;
+}
+
+.similarBtn {
+  flex: 1;
+  height: 34px;
+  border-radius: 12px;
+  background-color: transparent;
+  border: 1px solid #E1E6E3;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 16px;
+  transition: opacity 0.15s ease;
+}
+
+.similarBtn:active {
+  opacity: 0.8;
+}
+.swipeActions {
+  display: flex;
+  align-self: stretch;
+  margin-left: 12px;
+  width: 160px;
+  min-width: 160px;
+  flex-shrink: 0;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  overflow: hidden;
+  scroll-snap-align: end;
+  scroll-snap-stop: always;
+}
+
+.swipeHeartBtn {
+  flex: 1;
+  width: 80px;
+  align-self: stretch;
+  height: 100%;
+  min-height: 100%;
+  background-color: #F4F5F5;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 0;
+  transition: background-color 0.15s ease;
+}
+
+.swipeHeartBtn:active {
+  background-color: #E6E8E9;
+}
+
+.heartIconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.15s ease;
+}
+
+.swipeHeartBtn:active .heartIconWrapper {
+  transform: scale(0.9);
+}
+
+.favIconClick {
+  animation: favClickScale 0.35s ease-out;
+}
+
+@keyframes favClickScale {
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.swipeDeleteBtn {
+  flex: 1;
+  width: 80px;
+  align-self: stretch;
+  height: 100%;
+  min-height: 100%;
+  background-color: #FF3B30;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  transition: background-color 0.15s ease;
+}
+
+.swipeDeleteBtn:active {
+  background-color: #E0352A;
+}
+
+@media (min-width: 1025px) {
+  .itemContainer { width: 100%; margin: 0; padding: 0; }
+
+  .itemWrapper {
+    gap: 16px;
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .itemContent {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+
+  .itemContent { gap: 18px; }
+  .price { font-size: 19px; }
+  .title { font-size: 15px; line-height: 20px; }
+  .actionsRow { width: fit-content; gap: 10px; }
+  .stepper { flex: 0 0 110px; }
+  .buyBtn, .similarBtn { flex: 0 0 auto; padding-inline: 20px; }
+
+  .swipeActions {
+    align-self: center;
+    width: auto;
+    min-width: 0;
+    gap: 8px;
+    border-radius: 0;
+  }
+
+  .swipeHeartBtn,
+  .swipeDeleteBtn {
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
+    border-radius: 12px;
+  }
+
+  .swipeDeleteBtn { background: #f3f5f4; }
+  .swipeDeleteBtn svg path:nth-of-type(-n + 2) { stroke: #b83c32; }
+  .swipeDeleteBtn svg path:nth-of-type(3) { fill: #b83c32; }
+  .swipeDeleteBtn svg path:nth-of-type(n + 4) { stroke: #fff; }
+  .swipeDeleteBtn:hover { background: #f9eae8; }
+}

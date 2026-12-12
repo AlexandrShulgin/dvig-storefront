@@ -1,0 +1,50 @@
+.favouriteMenuButton {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  color: #3c4c61;
+  transition: color var(--transition-duration) ease;
+  height: 40px;
+}
+
+.buttonTitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 133%;
+  color: #72859c;
+}
+
+.buttonTitle.active {
+  color: #0b1f3a;
+}
+
+.icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity var(--transition-duration) ease;
+}
+
+.favouriteCount {
+  position: absolute;
+  border-radius: 9999px;
+  width: 16px;
+  height: 16px;
+  box-shadow: 0 4px 10px 0 rgba(245, 88, 21, 0.28), 0 10px 24px -4px rgba(245, 88, 21, 0.2);
+  background: #f55815;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0em;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  right: 14px;
+  top: -6px;
+}

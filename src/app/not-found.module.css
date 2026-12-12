@@ -1,0 +1,193 @@
+.pageWrapperMobile {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #F4F5F5;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.topCard {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 0 0 28px 28px;
+  padding: 14px 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.searchHeader {
+  width: 100%;
+  padding: 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+.searchPill {
+  width: 100%;
+  height: 44px;
+  background-color: rgba(238, 241, 242, 0.9);
+  border-radius: 9999px;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.searchPill:active {
+  background-color: rgba(228, 232, 234, 0.95);
+}
+
+.searchPlaceholder {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #7A8580;
+  user-select: none;
+}
+
+.notFoundBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  color: #161C19;
+  text-align: center;
+  margin: 0;
+}
+
+.description {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  text-align: center;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.homeLink {
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #007AFF;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.homeLink:hover {
+  opacity: 0.8;
+}
+
+.bottomCard {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 28px 28px 0 0;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.recommendationsSection {
+  padding: 0 16px;
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  color: #161C19;
+  margin: 0 0 14px 0;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 8px;
+  row-gap: 24px;
+}
+
+.observerTarget {
+  height: 20px;
+  width: 100%;
+}
+.pageWrapperDesktop {
+  width: 100%;
+  min-height: calc(100vh - 200px);
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+
+.desktopInnerContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: 440px;
+  text-align: center;
+}
+
+.desktopTitle {
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 36px;
+  color: #161C19;
+  margin: 0;
+}
+
+.desktopDescription {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #161C19;
+  margin: 0 0 8px 0;
+}
+
+.desktopHomeLink {
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 22px;
+  color: #007AFF;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.desktopHomeLink:hover {
+  opacity: 0.8;
+}

@@ -1,0 +1,383 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background-color: rgba(11, 15, 13, 0.34);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.topBackdropTouchArea {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 62px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.modalContainer {
+  position: relative;
+  width: 100%;
+  max-width: var(--mobile-sheet-max-width, 430px);
+  margin: 0 auto;
+  height: calc(100dvh - 62px);
+  max-height: calc(100vh - 62px);
+  background-color: #ffffff;
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 -8px 24px -14px rgba(11, 15, 13, 0.14), 0 -2px 6px -3px rgba(11, 15, 13, 0.07);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.mapArea {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #e5ece8;
+  background-image: url('/images/order-detail/static-map.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  user-select: none;
+  -webkit-user-select: none;
+  overflow: hidden;
+}
+
+.mapCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+}
+
+.closeButton {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 20;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  padding: 0;
+}
+
+.closeButton:active {
+  transform: scale(0.94);
+  background-color: #f7f9f8;
+}
+
+.pinMarker {
+  position: absolute;
+  top: calc(50% - 150px);
+  left: 50%;
+  transform: translate(-50%, -100%);
+  width: 46px;
+  height: 74px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.pinMarker img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.bottomSheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: #ffffff;
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+  padding: 10px 16px 14px 16px;
+  padding-bottom: max(14px, env(safe-area-inset-bottom));
+  box-shadow: 0 -8px 24px -14px rgba(11, 15, 13, 0.14), 0 -2px 6px -3px rgba(11, 15, 13, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 30;
+  box-sizing: border-box;
+  will-change: transform;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  touch-action: pan-y;
+}
+
+.bottomSheetHidden {
+  transform: translate3d(0, 100%, 0) !important;
+  pointer-events: none !important;
+  visibility: hidden;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.25s !important;
+}
+
+.dragHandleArea {
+  width: 100%;
+  padding: 4px 0 6px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.dragHandle {
+  width: 38px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: #e1e6e3;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.sheetContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.pointTitle {
+  margin: 0;
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  color: #161c19;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.rowsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.rowsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+}
+.infoRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  box-sizing: border-box;
+  min-height: 44px;
+}
+
+.infoRowBetween {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  box-sizing: border-box;
+  min-height: 44px;
+}
+
+.rowIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #161c19;
+}
+
+.rowText {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161c19;
+  letter-spacing: 0;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+
+.rowLeftGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.scheduleToggleBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #7a8580;
+  letter-spacing: 0;
+}
+
+.chevronIcon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.chevronIconOpen {
+  transform: rotate(180deg);
+}
+
+.expandedSchedule {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin-top: 16px;
+  margin-bottom: 4px;
+  animation: fadeIn 0.2s ease;
+  box-sizing: border-box;
+}
+
+.scheduleItem {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  height: 20px;
+}
+
+.scheduleDay {
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #5e686c;
+  white-space: nowrap;
+}
+
+.scheduleDots {
+  flex: 1;
+  height: 10px;
+  min-width: 20px;
+}
+
+.scheduleTime {
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161c19;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.routeButton {
+  width: 100%;
+  height: 48px;
+  border-radius: 18px;
+  background-color: #161c19;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  margin-top: 4px;
+}
+
+.routeButton:active {
+  opacity: 0.9;
+  transform: scale(0.99);
+}
+
+.routeButton::-webkit-details-marker {
+  display: none;
+}
+
+.routeButton:focus-visible {
+  outline: 2px solid #161c19;
+  outline-offset: 2px;
+}
+
+.routeOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.routeOptions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #dce2df;
+  border-radius: 12px;
+  color: #161c19;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.routeOptions a:hover {
+  background-color: #f3f5f4;
+}

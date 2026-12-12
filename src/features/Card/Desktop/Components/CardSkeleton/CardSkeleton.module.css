@@ -1,0 +1,101 @@
+.skeletonWrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  margin-bottom: 60px;
+}
+
+.shimmer {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.breadcrumbs {
+  width: 300px;
+  height: 20px;
+  margin-bottom: 20px;
+}
+
+.title {
+  width: 60%;
+  height: 32px;
+  margin-bottom: 30px;
+}
+
+.main {
+  display: flex;
+  gap: 30px;
+}
+
+.imageBlock {
+  width: 450px;
+  height: 450px;
+  flex-shrink: 0;
+}
+
+.infoBlock {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sectionTitle {
+  width: 150px;
+  height: 24px;
+  background-color: #f3f4f6;
+  border-radius: 4px;
+}
+
+.row {
+  width: 100%;
+  height: 20px;
+  background-color: #f9fafb;
+  border-radius: 4px;
+}
+
+.priceBlock {
+  width: 250px;
+  height: 300px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .main {
+    flex-direction: column;
+  }
+
+  .imageBlock {
+    width: 100%;
+    height: 300px;
+  }
+
+  .priceBlock {
+    width: 100%;
+    height: 200px;
+  }
+
+  .infoBlock {
+    width: 100%;
+  }
+}

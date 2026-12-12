@@ -1,0 +1,143 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(15, 26, 42, 0.6);
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  animation: fadeIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.overlayClosing {
+  animation: fadeOut 0.25s ease-in forwards;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.modal {
+  background: #FFFFFF;
+  width: 100%;
+  box-sizing: border-box;
+  animation: slideUp 0.25s ease-out;
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px 24px 0 0;
+  padding: 10px 25px 16px 16px;
+  height: 204px;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+.closing {
+  animation: slideDown 0.25s ease-in forwards;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(100%);
+  }
+}
+
+.dragArea {
+  padding: 10px 0 16px;
+  margin: -10px 0 0;
+  display: flex;
+  justify-content: center;
+  touch-action: none;
+}
+
+.dragHandle {
+  border-radius: 9999px;
+  width: 38px;
+  height: 4px;
+  background: #b8c6d8;
+  flex-shrink: 0;
+}
+
+.authButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 7px;
+}
+
+.authBtn {
+  border: 1px solid #b8c6d8;
+  border-radius: 12px;
+  padding: 10px;
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 147%;
+  letter-spacing: 0em;
+  color: #0f1a2a;
+  gap: 10px;
+}
+
+.authBtn:active {
+  opacity: 0.7;
+}
+
+.divider {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  letter-spacing: 0em;
+  color: #0f1a2a;
+  text-align: center;
+}
+
+.termsText {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0em;
+  color: #55677e;
+  margin-top: 16px;
+}
+
+.termsLink {
+  color: #0076dc;
+  text-decoration: none;
+}

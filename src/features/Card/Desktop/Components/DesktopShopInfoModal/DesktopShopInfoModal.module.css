@@ -1,0 +1,310 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.overlay.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modalWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modalWrapper.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+
+.topCloseBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0px 0px 3px rgba(11, 15, 13, 0.06), 0px 0px 12px rgba(11, 15, 13, 0.12);
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  padding: 0;
+}
+
+.topCloseBtn:hover {
+  background-color: #F4F5F5;
+}
+
+.topCloseBtn:active {
+  transform: scale(0.95);
+}
+
+.modalCard {
+  width: 440px;
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 24px 28px;
+  box-shadow: 0px 0px 6px -1px rgba(11, 15, 13, 0.06), 0px 0px 24px -8px rgba(11, 15, 13, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-sizing: border-box;
+  overflow: visible;
+  position: relative;
+}
+
+.titleSection {
+  width: 100%;
+}
+
+.title {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.contentSection {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.banner {
+  background-color: #F4F5F5;
+  border-radius: 24px;
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  width: 100%;
+  height: 88px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.bannerTitle {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.bannerDesc {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #5E686C;
+  margin: 0;
+  padding: 0;
+  white-space: pre-line;
+  letter-spacing: 0;
+}
+
+.bannerBadgeWrapper {
+  position: absolute;
+  right: -8px;
+  top: -16px;
+  width: 84px;
+  height: 84px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.bannerBadge {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  display: block;
+}
+
+.metricsList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.metricRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  width: 100%;
+  border-bottom: 1px solid transparent;
+}
+
+.metricLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.metricLabel {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+}
+
+.metricValue {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #7A8580;
+  white-space: nowrap;
+}
+
+.legalSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.legalTitle {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  color: #161C19;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.legalText {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.footerActions {
+  display: flex;
+  gap: 4px;
+  width: 100%;
+  align-items: center;
+}
+
+.complainBtn {
+  flex: 1;
+  height: 48px;
+  border-radius: 14px;
+  background-color: #EEF1F2;
+  color: #FF3B30;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.complainBtn:hover {
+  background-color: #E5EAEC;
+}
+
+.closeBtn {
+  flex: 1;
+  height: 48px;
+  border-radius: 14px;
+  background-color: #E5EAEC;
+  color: #161C19;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.closeBtn:hover {
+  background-color: #D9DEDA;
+}

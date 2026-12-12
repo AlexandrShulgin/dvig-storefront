@@ -1,0 +1,154 @@
+.section {
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sectionTitle {
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 500;
+  color: #161C19;
+  line-height: 20px;
+}
+
+.input {
+  background-color: #f7f8fb;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  padding: 0 16px;
+  height: 44px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  color: #111827;
+  outline: none;
+  box-sizing: border-box;
+  box-shadow: none;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: #111827;
+}
+
+.activeInput {
+  border-color: #111827;
+}
+
+.clearButton {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.input::placeholder {
+  color: #98a2b3;
+}
+
+.error {
+  border-color: #D14A3A !important;
+}
+
+.errorText {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  color: #D14A3A;
+  font-family: var(--font-family);
+  font-size: 12px;
+  line-height: normal;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle {
+  width: 40px;
+  height: 22px;
+  background-color: #dce3ec;
+  border-radius: 9999px;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.toggleActive {
+  background-color: #111827;
+}
+
+.toggleCircle {
+  width: 18px;
+  height: 18px;
+  background-color: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s ease;
+}
+
+.toggleActive .toggleCircle {
+  transform: translateX(18px);
+}
+
+.toggleLabelText {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  color: #111827;
+  line-height: 20px;
+}
+
+.whiteInput {
+  background-color: #fff !important;
+}
+
+.readOnlyInput {
+  pointer-events: none;
+  cursor: default;
+  color: #98a2b3 !important;
+}
+
+.readOnlyInput:focus {
+  border-color: #dce3ec !important;
+}

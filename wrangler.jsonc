@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dvig",
+  "vars": {
+    "INTERNAL_API_URL": "https://catalog.example.invalid/store-api",
+    "NEXT_PUBLIC_HOSTNAME": "dvig.chenneldps.workers.dev",
+    "NEXT_PUBLIC_INDEPENDENT_CATALOG": "true"
+  },
+  "compatibility_date": "2026-12-07",
+  "main": "cloudflare/storefront-entry.mjs",
+  "services": [
+    {
+      "binding": "CATALOG_API",
+      "service": "dvig-independent-catalog"
+    }
+  ],
+  "assets": {
+    "directory": "dist/client",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/*",
+      "!/_next/static/*",
+      "!/*/_next/static/*"
+    ]
+  }
+}

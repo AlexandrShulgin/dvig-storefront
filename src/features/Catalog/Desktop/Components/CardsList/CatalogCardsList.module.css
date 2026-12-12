@@ -1,0 +1,26 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1120px;
+  min-width: 0;
+}
+
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 236px);
+  column-gap: calc((100% - 944px) / 3);
+  row-gap: 28px;
+  width: 100%;
+  max-width: 1120px;
+}
+
+.list {
+  display: flex !important;
+  flex-direction: column;
+  gap: 34px;
+  width: 100%;
+  max-width: 1120px;
+  min-width: 0;
+  margin: 0;
+}

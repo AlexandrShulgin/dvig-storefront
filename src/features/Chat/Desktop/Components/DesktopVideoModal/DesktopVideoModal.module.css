@@ -1,0 +1,194 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 15, 13, 0.58);
+  z-index: 10010;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.overlay.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modalWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  max-width: 1280px;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modalWrapper.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+
+.closeButton {
+  width: 34px;
+  height: 34px;
+  border-radius: 28px;
+  background: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  margin-bottom: 18px;
+  flex-shrink: 0;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  padding: 0;
+}
+
+.closeButton:hover {
+  background-color: #F6F7F7;
+  transform: scale(1.04);
+}
+
+.videoCard {
+  width: 1280px;
+  height: 720px;
+  max-width: 100%;
+  max-height: calc(100vh - 170px);
+  aspect-ratio: 16 / 9;
+  border-radius: 0;
+  overflow: hidden;
+  position: relative;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.videoElement {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  cursor: pointer;
+}
+
+.centerPlayButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.88);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #161C19;
+  transition: transform 0.15s ease, background-color 0.15s ease, opacity 0.2s ease;
+  z-index: 5;
+  padding: 0;
+}
+
+.centerPlayButton:hover {
+  background: #FFFFFF;
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.seekBarPill {
+  margin-top: 24px;
+  width: 540px;
+  max-width: 100%;
+  height: 42px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  box-shadow: 0px -8px 24px -14px rgba(11, 15, 13, 0.14), 0px -2px 6px -3px rgba(11, 15, 13, 0.07);
+  display: flex;
+  align-items: center;
+  padding: 12px 10px;
+  gap: 8px;
+  box-sizing: border-box;
+  z-index: 5;
+  flex-shrink: 0;
+}
+
+.timeText {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+  flex-shrink: 0;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.progressTrack {
+  flex-grow: 1;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: #AEB8BC;
+  position: relative;
+  cursor: pointer;
+}
+
+.progressFill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-radius: 9999px;
+  background-color: #161C19;
+}

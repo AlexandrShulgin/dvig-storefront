@@ -1,0 +1,27 @@
+.catalogMenuButton {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.catalogMenuButton:hover {
+  color: var(--blue-1);
+}
+
+@media (max-width: 1024px) {
+  .catalogMenuButton {
+    font-size: 11px;
+    gap: 3px;
+  }
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  .catalogMenuButton:hover {
+    color: var(--text-hover-color);
+  }
+}

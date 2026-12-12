@@ -1,0 +1,167 @@
+.section {
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 36px;
+}
+
+.iconWrapper {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.headerTextGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timeTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  color: rgba(22, 28, 25, 1);
+}
+
+.methodSubtitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: rgba(94, 104, 108, 1);
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100px;
+  height: 75px;
+  background-color: rgba(244, 245, 245, 1);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.productImage {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.countBadge {
+  position: absolute;
+  bottom: -3px;
+  right: -3px;
+  background-color: rgba(244, 245, 245, 1);
+  border: 2px solid #FFFFFF;
+  border-radius: 9999px;
+  padding: 0 4px;
+  height: 14px;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 12px;
+  color: rgba(22, 28, 25, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.brand {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 14px;
+  color: rgba(22, 28, 25, 1);
+}
+
+.separator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4px;
+  height: 6px;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.sku {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  color: rgba(22, 28, 25, 1);
+}
+
+.title {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: rgba(22, 28, 25, 1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.price {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  color: rgba(22, 28, 25, 1);
+  margin-top: 2px;
+}
+
+.itemDivider {
+  height: 1px;
+  background-color: rgba(225, 230, 227, 1);
+  width: 100%;
+}

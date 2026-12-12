@@ -1,0 +1,154 @@
+.footer {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0 40px 20px 40px;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.footerContent {
+  width: 100%;
+  max-width: var(--page-max-width);
+  border-top: 1px solid #E1E6E3;
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  box-sizing: border-box;
+}
+
+.footerContent.noBorder {
+  border-top: none;
+}
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.topRowLeft {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.topRowRight {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.navItem {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  transition: color 0.15s ease;
+  white-space: nowrap;
+}
+
+.navItem:hover {
+  color: #5E686C;
+}
+.middleRow {
+  display: flex;
+  gap: 48px;
+  width: 100%;
+}
+
+.descriptionText {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5E686C;
+  margin: 0;
+}
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.legalLinks {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.copyright {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5E686C;
+  white-space: nowrap;
+}
+
+.legalLink {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5E686C;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.legalLink:hover {
+  color: #161C19;
+}
+
+.socialIcons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.socialIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.socialIcon:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1140px) {
+  .topRowLeft,
+  .topRowRight,
+  .middleRow,
+  .legalLinks {
+    gap: 32px;
+  }
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  .navItem:hover {
+    color: var(--text-hover-color);
+  }
+
+  .legalLink:hover {
+    color: var(--text-hover-color);
+  }
+}

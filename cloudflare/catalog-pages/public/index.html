@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Демонстрационный каталог DVIG</title>
+  <link rel="stylesheet" href="/catalog.css">
+  <script type="module" src="/catalog.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="/">DVIG</a>
+      <h1>Каталог запчастей</h1>
+      <p>Демонстрация. Товары, цены и остатки сгенерированы для проверки.</p>
+    </header>
+    <section aria-label="Предложения">
+      <div class="filters">
+        <label>Артикул или название <input id="query" type="search" placeholder="Например, фильтр"></label>
+        <label>Источник <select id="supplier"><option value="">Все источники</option></select></label>
+      </div>
+      <p id="status" role="status">Загружаем каталог…</p>
+      <div class="table-wrap">
+        <table hidden>
+          <thead><tr><th>Товар</th><th>Артикул</th><th>Источник</th><th>Цена</th><th>Остаток</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

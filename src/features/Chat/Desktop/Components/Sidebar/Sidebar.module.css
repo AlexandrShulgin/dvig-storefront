@@ -1,0 +1,350 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 430px;
+  padding-left: 0;
+  height: 100%;
+  background-color: #FFFFFF;
+  border-right: none;
+  box-shadow: 8px 0 24px -14px rgba(11, 15, 13, 0.14), 2px 0 6px -3px rgba(11, 15, 13, 0.07);
+  position: relative;
+  z-index: 10;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.listContainer {
+  flex-grow: 1;
+  background-color: #FFFFFF;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.scrollArea {
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 20px 0;
+  gap: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #7A8580 transparent;
+  box-sizing: border-box;
+}
+
+.scrollArea::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollArea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollArea::-webkit-scrollbar-thumb {
+  background-color: #7A8580;
+  border-radius: 9999px;
+}
+
+.scrollArea::-webkit-scrollbar-thumb:hover {
+  background-color: #5E686C;
+}
+
+.scrollArea::-webkit-scrollbar-button:single-button:vertical:decrement {
+  height: 10px;
+  width: 6px;
+  background-position: center 2px;
+  background-repeat: no-repeat;
+  background-size: 6px 6px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 6.5 6'%3E%3Cpath d='M1.65 2.31C2.21 1.41 2.49 0.96 2.86 0.82C3.11 0.73 3.39 0.73 3.64 0.82C4.01 0.96 4.29 1.41 4.85 2.31C5.48 3.32 5.8 3.83 5.74 4.24C5.71 4.53 5.56 4.79 5.34 4.98C5.02 5.25 4.43 5.25 3.25 5.25C2.07 5.25 1.48 5.25 1.16 4.98C0.94 4.79 0.79 4.53 0.76 4.24C0.7 3.83 1.02 3.32 1.65 2.31Z' fill='%237A8580' stroke='%237A8580' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.scrollArea::-webkit-scrollbar-button:single-button:vertical:increment {
+  height: 10px;
+  width: 6px;
+  background-position: center 2px;
+  background-repeat: no-repeat;
+  background-size: 6px 6px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 6.5 6'%3E%3Cpath transform='rotate(180 3.25 3)' d='M1.65 2.31C2.21 1.41 2.49 0.96 2.86 0.82C3.11 0.73 3.39 0.73 3.64 0.82C4.01 0.96 4.29 1.41 4.85 2.31C5.48 3.32 5.8 3.83 5.74 4.24C5.71 4.53 5.56 4.79 5.34 4.98C5.02 5.25 4.43 5.25 3.25 5.25C2.07 5.25 1.48 5.25 1.16 4.98C0.94 4.79 0.79 4.53 0.76 4.24C0.7 3.83 1.02 3.32 1.65 2.31Z' fill='%237A8580' stroke='%237A8580' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.assistantCard {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 99px;
+  align-items: center;
+  padding: 13.5px 20px;
+  gap: 12px;
+  cursor: pointer;
+  border-radius: 0;
+  transition: background-color 0.15s ease;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.assistantCard:hover {
+  background-color: #F4F5F5;
+}
+
+.assistantCardActive {
+  background-color: #F4F5F5 !important;
+}
+
+.assistantAvatarSpace {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assistantAvatarImg {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+}
+
+.assistantContent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.assistantTitle {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161C19;
+}
+
+.assistantDesc {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5E686C;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.assistantCard .separator {
+  position: absolute;
+  bottom: 0;
+  left: 104px;
+  width: 306px;
+  height: 1px;
+  background-color: #E1E6E3;
+  margin: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.assistantCard:hover .separator,
+.assistantCard:has(+ :hover) .separator,
+.assistantCardActive .separator,
+.separator {
+  width: 306px;
+  height: 1px;
+  background-color: #E1E6E3;
+  margin-left: 104px;
+  margin-top: 0;
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+.contextMenu {
+  position: fixed;
+  z-index: 100000;
+  background: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  padding: 2px 0;
+  width: 180px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  overflow: hidden;
+  animation: iosPopup 0.18s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@keyframes iosPopup {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.contextMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 40px;
+  padding: 0 18px;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.contextMenuItem:first-child {
+  margin-top: -2px;
+  height: 42px;
+  padding-top: 2px;
+}
+
+.contextMenuItem:last-child {
+  margin-bottom: -2px;
+  height: 42px;
+  padding-bottom: 2px;
+}
+
+.contextMenuItem:only-child {
+  margin-top: -2px;
+  margin-bottom: -2px;
+  height: 44px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.contextMenuItem:hover {
+  background-color: #F4F5F5;
+}
+
+.contextMenuItem:active {
+  background-color: #E7E9E8;
+}
+
+.contextMenuIcon {
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  animation: fadeIn 0.15s ease-out;
+}
+
+.modalCard {
+  background: #FFFFFF;
+  border-radius: 20px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  padding: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  animation: scaleIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modalTitle {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0 0 8px 0;
+}
+
+.modalDescription {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #5E686C;
+  margin: 0 0 20px 0;
+}
+
+.modalButtonsRow {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.modalCancelBtn {
+  flex: 1;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #F4F5F5;
+  color: #161C19;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.modalCancelBtn:hover {
+  background-color: #EAEAEA;
+}
+
+.modalDeleteBtn {
+  flex: 1;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #FF3B30;
+  color: #FFFFFF;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.modalDeleteBtn:hover {
+  background-color: #E0352B;
+}

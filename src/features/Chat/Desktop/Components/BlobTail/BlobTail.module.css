@@ -1,0 +1,17 @@
+.tail {
+  position: absolute;
+  bottom: 0;
+  width: 25px;
+  height: 14px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.left {
+  left: -8px;
+  transform: scaleX(-1);
+}
+
+.right {
+  right: -8px;
+}

@@ -1,0 +1,63 @@
+.mapWrapper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #EBF0F2;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  contain: strict;
+  overscroll-behavior: contain;
+}
+
+.mapContainer {
+  width: 100%;
+  height: 100%;
+  transform: translateZ(0);
+  touch-action: manipulation;
+  overscroll-behavior: contain;
+}
+.courierCenterPin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -69px);
+  pointer-events: none;
+  z-index: 35;
+  width: 46px;
+  height: 69px;
+}
+
+.shopActiveMarker {
+  display: block;
+  width: 46px;
+  height: 69px;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0px 2px 6px rgba(11, 15, 13, 0.08));
+}
+.loadingContainer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F4F5F5;
+  z-index: 10;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(22, 28, 25, 0.1);
+  border-top-color: #161C19;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

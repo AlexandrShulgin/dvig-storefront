@@ -1,0 +1,124 @@
+.container {
+}
+
+.title {
+  font-family: 'Golos Text', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.listWrapper {
+  position: relative;
+  max-height: 384px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fog {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 296px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 86%, rgba(255, 255, 255, 1) 100%);
+  pointer-events: none;
+}
+
+.moreButtonWrapper {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 24px;
+}
+
+.card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 20px;
+  background: #F7F8FB;
+  border-radius: 12px;
+}
+
+.brandIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.carName {
+  font-family: 'Golos Text', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+}
+
+.checkBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  background-color: #22C55E;
+  border-radius: 9999px;
+  color: #FFFFFF;
+}
+
+.carGen {
+  font-family: 'Golos Text', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  color: #667085;
+}
+
+.moreButton {
+  height: 32px;
+  padding: 6px 16px;
+  background: #FFFFFF;
+  border: 1px solid #DCE3EC;
+  border-radius: 8px;
+  font-family: 'Golos Text', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  color: #111827;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.disclaimer {
+  font-family: 'Golos Text', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #98A2B3;
+}

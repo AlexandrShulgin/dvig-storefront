@@ -1,0 +1,178 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 580px;
+  flex-shrink: 0;
+}
+
+.mainImageWrapper {
+  width: 580px;
+  height: 435px;
+  aspect-ratio: 600 / 450;
+  background-color: #F4F5F5;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.mainImageWrapper:hover .mainImage {
+  transform: scale(1.02);
+}
+
+.mainNavBtnLeft {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: rgba(11, 15, 13, 0.24);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  z-index: 5;
+  padding: 0;
+}
+
+.mainNavBtnLeft:hover {
+  background-color: rgba(11, 15, 13, 0.44);
+}
+
+.mainNavBtnLeft:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.mainNavBtnRight {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: rgba(11, 15, 13, 0.24);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  z-index: 5;
+  padding: 0;
+}
+
+.mainNavBtnRight:hover {
+  background-color: rgba(11, 15, 13, 0.44);
+}
+
+.mainNavBtnRight:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.noImagePlaceholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #D9DEDA;
+}
+
+.thumbnailsTrack {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+.thumbnailItem {
+  width: 93px;
+  height: 70px;
+  border-radius: 14px;
+  background-color: #F4F5F5;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  border: 2.75px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.thumbnailItem:hover {
+  border-color: #E1E6E3;
+}
+
+.thumbnailActive {
+  border-color: #161C19 !important;
+}
+
+.thumbnailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.carouselNavBtn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 36px;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  border: none;
+  border-radius: 14px 0 0 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.15s ease;
+  z-index: 2;
+}
+
+.carouselNavBtn:hover {
+  background: #FFFFFF;
+}
+
+.carouselNavBtnLeft {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  border: none;
+  border-radius: 0 14px 14px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.15s ease;
+  z-index: 2;
+}
+
+.carouselNavBtnLeft:hover {
+  background: #FFFFFF;
+}

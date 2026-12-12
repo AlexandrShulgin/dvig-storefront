@@ -1,0 +1,306 @@
+.container {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 16px 16px 16px;
+  background: transparent;
+  box-sizing: border-box;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.topSlotWrapper,
+.replyBar,
+.inputPill,
+.recordingPill {
+  pointer-events: auto;
+}
+
+.topSlotWrapper {
+  width: 100%;
+  max-width: 774px;
+  margin-bottom: 16px;
+}
+.replyBar {
+  width: 100%;
+  max-width: 774px;
+  background: #FFFFFF;
+  border-radius: 14px;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.replyBarInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 1.5px solid #161C19;
+  padding-left: 10px;
+  min-width: 0;
+  flex: 1;
+  gap: 2px;
+}
+
+.replyBarName {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.replyBarText {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #5E686C;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.replyBarCloseBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: #7A8580;
+  border-radius: 50%;
+  transition: color 0.15s ease;
+}
+
+.replyBarCloseBtn:hover {
+  color: #161C19;
+}
+
+.inputPill {
+  width: 100%;
+  max-width: 774px;
+  min-height: 50px;
+  max-height: 200px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  gap: 10px;
+  box-sizing: border-box;
+  transition: border-radius 0.15s ease, box-shadow 0.15s ease;
+  position: relative;
+}
+
+.inputPillMultiline {
+  border-radius: 20px !important;
+  align-items: flex-end;
+  max-height: 200px;
+}
+
+.iconButton {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  flex-shrink: 0;
+  color: #161C19;
+  transition: background-color 0.15s ease;
+}
+
+.iconButton:hover {
+  background-color: #F7F8F8;
+}
+
+.attachWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.textInputWrapper {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.textarea {
+  width: 100%;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  resize: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  min-height: 20px;
+  max-height: 188px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #D9DEDA transparent;
+}
+
+.textarea::-webkit-scrollbar {
+  width: 4px;
+}
+
+.textarea::-webkit-scrollbar-thumb {
+  background-color: #D9DEDA;
+  border-radius: 9999px;
+}
+
+.textarea::placeholder {
+  color: #7A8580;
+}
+.sendButton {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  border: none;
+  background-color: #161C19;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  flex-shrink: 0;
+  color: #FFFFFF;
+  transition: opacity 0.15s ease;
+}
+
+.sendButton:hover {
+  opacity: 0.9;
+}
+
+.sendButton:active {
+  opacity: 0.8;
+}
+
+.recordingPill {
+  width: 100%;
+  max-width: 774px;
+  height: 50px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 6px 6px 20px;
+  box-sizing: border-box;
+}
+
+.recordingTimerGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.recordingDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #FF3B30;
+  animation: blinkRecordingDot 1s infinite;
+}
+
+@keyframes blinkRecordingDot {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.recordingTimer {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.cancelRecordBtn {
+  background: transparent;
+  border: none;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #161C19;
+  cursor: pointer;
+  padding: 4px 12px;
+  border-radius: 8px;
+  transition: opacity 0.15s ease;
+}
+
+.cancelRecordBtn:hover {
+  opacity: 0.7;
+}
+
+.sendVoiceBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  border: none;
+  background-color: #161C19;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  flex-shrink: 0;
+  color: #FFFFFF;
+  transition: opacity 0.15s ease;
+}
+
+.sendVoiceBtn:hover {
+  opacity: 0.9;
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  .replyBarCloseBtn:hover {
+    color: var(--text-hover-color);
+  }
+}

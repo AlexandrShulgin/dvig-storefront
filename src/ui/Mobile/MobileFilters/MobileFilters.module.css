@@ -1,0 +1,489 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: #FFFFFF;
+  z-index: 1500;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: slideUpFast 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+@keyframes slideUpFast {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.header {
+  width: 100%;
+  background: #FFFFFF;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.headerRow {
+  height: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.headerSideCol {
+  width: 90px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.headerSideColLeft {
+  justify-content: flex-start;
+}
+
+.headerSideColRight {
+  justify-content: flex-end;
+}
+
+.closeButton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #161C19;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.resetButton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5E686C;
+  text-align: right;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.resetButton:active {
+  opacity: 0.7;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161C19;
+  text-align: center;
+  margin: 0;
+  white-space: nowrap;
+}
+.scrollContent {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 14px 16px 90px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+  width: 100%;
+}
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.sectionHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.sectionTitle {
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0;
+}
+
+.vinButton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.allManufacturersLink {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  -webkit-tap-highlight-color: transparent;
+}
+.fieldRow {
+  width: 100%;
+  height: 44px;
+  background: #EEF1F2;
+  border-radius: 16px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  border: none;
+  text-align: left;
+}
+
+.fieldLabel {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #7A8580;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fieldSelected {
+  color: #161C19;
+}
+
+.fieldDisabled {
+  color: #AEB8BC;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.fieldDisabled .chevronIcon path {
+  stroke: #AEB8BC;
+  stroke-width: 1.5;
+}
+
+.chevronIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #7A8580;
+}
+.twoColsRow {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.twoColsRow > .fieldRow {
+  flex: 1;
+  min-width: 0;
+}
+.autoFieldsStack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.priceInputsRow {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.priceInputWrapper {
+  flex: 1 1 0%;
+  min-width: 0;
+  width: 0;
+  height: 44px;
+  background: #EEF1F2;
+  border-radius: 16px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+}
+
+.pricePrefix {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #7A8580;
+  flex-shrink: 0;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.priceInputWrapper:focus-within .pricePrefix {
+  color: #161C19;
+}
+
+.priceInput {
+  flex: 1 1 0%;
+  min-width: 0;
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #7A8580;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.priceInputWrapper:focus-within .priceInput,
+.priceInput:focus {
+  color: #161C19;
+}
+
+.priceInput::-webkit-outer-spin-button,
+.priceInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.priceInput[type=number] {
+  -moz-appearance: textfield;
+}
+
+.priceInput::placeholder {
+  color: #7A8580;
+  opacity: 1;
+}
+
+.priceInput:focus::placeholder {
+  color: #B5BEBA;
+}
+.chipsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.chipsRow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+}
+
+.chip {
+  height: 36px;
+  border: 1px solid #e1e6e3;
+  border-radius: 14px;
+  padding: 7px 11px;
+  background: transparent;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 138%;
+  color: #161c19;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+  flex-shrink: 1;
+  min-width: 0;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chipActive {
+  border: 1.75px solid #161C19;
+  font-weight: 500;
+}
+
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  padding: 10px 16px max(14px, env(safe-area-inset-bottom, 14px)) 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+  z-index: 10;
+  box-sizing: border-box;
+}
+
+.applyButton {
+  width: 100%;
+  height: 48px;
+  background: #161C19;
+  border-radius: 18px;
+  border: none;
+  color: #FFFFFF;
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.applyButton:hover {
+  background: #252e2a;
+}
+
+.applyButton:active {
+  opacity: 0.85;
+}
+
+.applyButtonDisabled {
+  background: #AEB8BC;
+  color: #FFFFFF;
+  cursor: not-allowed;
+}
+
+.applyButtonDisabled:hover {
+  background: #AEB8BC;
+}
+
+.activeTagsRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: calc(100% + 32px);
+  margin-left: -16px;
+  margin-right: -16px;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.activeTagsRow::-webkit-scrollbar {
+  display: none;
+}
+
+.activeTag {
+  height: 32px;
+  background: #161C19;
+  border-radius: 9999px;
+  padding: 7px 6px 7px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  cursor: pointer;
+  border: none;
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+.activeTagText {
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 18px;
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.activeTagClose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.fieldClearButton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(235, 237, 238, 0.9) 25%,
+    rgba(245, 246, 247, 0.95) 50%,
+    rgba(235, 237, 238, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.chipSkeleton {
+  height: 38px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}

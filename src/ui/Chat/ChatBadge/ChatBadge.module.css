@@ -1,0 +1,33 @@
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #0f1a2a;
+  border-radius: 9999px;
+  box-sizing: border-box;
+}
+.positive {
+  padding: 6px 16px;
+  height: 32px;
+  background: #eaf7ee;
+  align-self: center;
+}
+.negative {
+  padding: 6px 16px;
+  height: 32px;
+  background: #feecec;
+  align-self: center;
+}
+.fastMessage {
+  border: 1px solid #0076dc;
+  padding: 8px 16px;
+  height: 36px;
+  background: transparent;
+  align-self: flex-start;
+  cursor: pointer;
+  white-space: nowrap;
+}

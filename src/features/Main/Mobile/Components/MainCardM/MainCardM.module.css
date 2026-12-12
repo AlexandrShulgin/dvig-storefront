@@ -1,0 +1,337 @@
+.card {
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+.imageWrapperOuter {
+  position: relative;
+  width: 100%;
+}
+
+.imageContainer {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background-color: #F4F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.favIcon {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  z-index: 11;
+  pointer-events: auto;
+  transition: transform 0.5s ease;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.favIconClick {
+  animation: favClickScale .35s;
+}
+
+@keyframes favClickScale {
+  50% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.swiperContainer,
+.carouselContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  touch-action: pan-x pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  will-change: scroll-position;
+}
+
+.carouselContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.carouselSlide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F4F5F5;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  pointer-events: none;
+}
+
+.imageContain {
+  object-fit: contain;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.imagePlaceholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: #F4F5F5;
+  border-radius: 18px;
+}
+
+.dotsContainer {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #FFFFFF;
+  border-radius: 9999px;
+  padding: 4px;
+  height: 12px;
+  box-sizing: border-box;
+}
+
+.dotsViewport {
+  overflow: hidden;
+  width: 100%;
+  height: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.dotsTrack {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+.dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: #D9DEDA;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, background-color 0.3s ease, opacity 0.3s ease;
+  transform-origin: center center;
+}
+
+.dotActive {
+  background-color: #161C19;
+}
+
+.dotNonActive {
+  width: 4px;
+  height: 4px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+}
+
+.priceWrapper {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.price {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161C19;
+}
+
+.priceWithDiscount {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #E0145E;
+}
+
+.oldPrice {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 22px;
+  color: #7A8580;
+  text-decoration: line-through;
+}
+
+.detailsCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.brandName {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  color: #161C19;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.separator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4px;
+  height: 6px;
+  flex-shrink: 0;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.articleName {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  color: #161C19;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.descriptionAndLocation {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  height: 36px;
+}
+
+.locationRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.statusLocal {
+  background-color: #00A97A;
+}
+
+.statusDelivery {
+  background-color: #5E686C;
+}
+
+.locationText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #5E686C;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

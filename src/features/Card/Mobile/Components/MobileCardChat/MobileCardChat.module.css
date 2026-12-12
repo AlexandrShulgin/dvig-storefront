@@ -1,0 +1,133 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0;
+}
+
+.chatBox {
+  background-color: #F4F5F5;
+  border-radius: 24px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 40px;
+  background: transparent;
+  border: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  resize: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  height: 30px;
+  box-sizing: border-box;
+}
+
+.scrollWrapper {
+  position: relative;
+  flex-grow: 1;
+  height: 30px;
+  overflow: hidden;
+}
+
+.chipsScroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  padding-right: 40px;
+}
+
+.chipsScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex-shrink: 0;
+  background-color: #FFFFFF;
+  border: none;
+  border-radius: 9999px;
+  padding: 6px 14px;
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #161C19;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.chipActive {
+  background-color: #161C19;
+  color: #FFFFFF;
+}
+
+.scrollFade {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 45px;
+  background: linear-gradient(90deg, rgba(244,245,245,0) 0%, rgba(244,245,245,0.9) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.sendButton {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  opacity: 0.3;
+  transition: opacity 0.2s ease;
+}
+
+.sendButtonActive {
+  opacity: 1;
+}
+
+.sendButton svg path {
+  fill: #161C19;
+}

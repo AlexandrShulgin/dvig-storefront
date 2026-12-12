@@ -1,0 +1,188 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.title {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+}
+
+.carouselWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.cardsTrack {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  padding-bottom: 4px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cardsTrackDragging {
+  cursor: grabbing !important;
+  scroll-behavior: auto !important;
+}
+
+.cardsTrackDragging .card {
+  cursor: grabbing !important;
+}
+
+.cardsTrack::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  width: 200px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+.imageWrapper {
+  width: 200px;
+  height: 150px;
+  border-radius: 14px;
+  background-color: #F4F5F5;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+.card:hover .image {
+  transform: scale(1.03);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.price {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 26px;
+  color: #161C19;
+  margin: 0;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  white-space: nowrap;
+}
+
+.name {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 40px;
+  transition: color 0.15s ease;
+}
+
+.card:hover .name {
+  color: #007AFF;
+}
+
+.cityRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.cityDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background-color: #22C55E;
+  flex-shrink: 0;
+}
+
+.cityName {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #5E686C;
+  white-space: nowrap;
+}
+
+.navBtn {
+  position: absolute;
+  top: 56px;
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: none;
+  box-shadow: 0px 0px 5px rgba(22, 28, 25, 0.03), 0px 8px 16px rgba(22, 28, 25, 0.09);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease, opacity 0.2s ease;
+  z-index: 5;
+}
+
+.navBtn:hover {
+  background-color: #F4F5F5;
+  box-shadow: 0px 0px 6px rgba(22, 28, 25, 0.05), 0px 10px 20px rgba(22, 28, 25, 0.12);
+}
+
+.navBtn:active {
+  transform: scale(0.95);
+}
+
+.navBtnLeft {
+  left: -19px;
+}
+
+.navBtnRight {
+  right: -19px;
+}

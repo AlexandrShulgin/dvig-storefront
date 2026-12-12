@@ -1,0 +1,161 @@
+.container {
+  min-height: 100vh;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.topSection {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+
+.galleryWrapper {
+  position: relative;
+  background-color: #F4F5F5;
+  width: 100%;
+}
+
+.mainDetailsCard {
+  background: #fff;
+  border-radius: 24px;
+  margin: -20px 16px 0 16px;
+  position: relative;
+  z-index: 2;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 0 24px -6px rgba(11, 15, 13, 0.18), 0 0 8px -1px rgba(11, 15, 13, 0.10);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.infoBlock {
+  background: #FFFFFF;
+  padding: 0;
+  border-radius: 24px;
+}
+
+.chatBlock {
+  background: #FFFFFF;
+  padding: 0;
+  border-radius: 24px;
+  margin-top: 3px;
+}
+
+.interestingBlock {
+  background: #FFFFFF;
+  padding: 0;
+  border-radius: 24px;
+  margin-top: 5px;
+}
+
+.shopBlock {
+  background: #FFFFFF;
+  border: 1px solid #e1e6e3;
+  border-radius: 24px;
+  padding: 14px 16px;
+  width: 398px;
+  max-width: 100%;
+  height: 118px;
+  box-sizing: border-box;
+}
+
+.variantsBlock {
+  background: #FFFFFF;
+  padding: 0;
+  border-radius: 24px;
+  margin-left: -16px;
+  margin-right: -16px;
+}
+
+.variantsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.variantsTitle {
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 17px;
+  font-weight: 700;
+  color: #161C19;
+  margin: 0;
+  line-height: 24px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.sectionTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: #161C19;
+  margin: 0 0 16px 0;
+  line-height: 24px;
+}
+
+.horizontalScrollWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.horizontalScroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 8px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  -webkit-overflow-scrolling: touch;
+}
+
+.horizontalScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.horizontalCard {
+  width: 170px;
+  flex-shrink: 0;
+}
+
+.scrollFade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 40px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.95) 100%);
+  pointer-events: none;
+  z-index: 3;
+  border-radius: 0 24px 24px 0;
+}
+
+.verticalGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  row-gap: 25px;
+  margin-top: -2px;
+  width: 100%;
+}
+@media (min-width: 1025px) {
+  .container { min-height: 55vh; gap: 32px; }
+  .topSection { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; gap: 32px; }
+  .galleryWrapper { border-radius: 28px; overflow: hidden; }
+  .mainDetailsCard { margin: 0; padding: 28px; }
+  .content { padding: 0; gap: 24px; }
+  .verticalGrid { grid-template-columns: repeat(auto-fill, minmax(188px, 1fr)); }
+}

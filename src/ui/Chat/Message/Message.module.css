@@ -1,0 +1,135 @@
+.messageFromMe {
+  border-radius: 9999px;
+  padding: 10px 16px;
+  max-width: 340px;
+  background: #e6f1fc;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 147%;
+  color: #0f1a2a;
+  align-self: flex-end;
+  position: relative;
+}
+
+.messageToMe {
+  border-radius: 9999px;
+  padding: 10px 16px;
+  max-width: 340px;
+  background: #f2f6fb;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 147%;
+  color: #0f1a2a;
+  align-self: flex-start;
+  position: relative;
+}
+
+.messageContent {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.messageTime {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 133%;
+  color: #72859c;
+}
+
+.messageFooter {
+  display: flex;
+  gap: 4px;
+  margin-bottom: -4px;
+}
+
+.messageFromMe.multiline {
+  border-radius: 20px 20px 0 20px;
+}
+
+.messageToMe.multiline {
+  border-radius: 20px 20px 20px 0;
+}
+
+.messageFromMe.multiline .messageFooter {
+  position: absolute;
+  bottom: 10px;
+  right: 16px;
+}
+
+.messageToMe.multiline .messageFooter {
+  position: absolute;
+  bottom: 10px;
+  right: 16px;
+}
+
+.messageText {
+  margin: 0;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.quoteBlock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 6px;
+  position: relative;
+  margin-bottom: 6px;
+  border-left: 2px solid #b2c0d1;
+}
+
+.quoteImage {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.quoteInfo {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.quoteName {
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 138%;
+  color: #0f1a2a;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.quoteText {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 138%;
+  color: #0f1a2a;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.messageFromMe.multiline .messageText::after {
+  content: '';
+  display: inline-block;
+  width: 55px;
+  height: 10px;
+}
+
+.messageToMe.multiline .messageText::after {
+  content: '';
+  display: inline-block;
+  width: 40px;
+  height: 10px;
+}

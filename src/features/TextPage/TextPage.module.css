@@ -1,0 +1,291 @@
+.container {
+  display: flex;
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+}
+
+.sidebar {
+  width: 303px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 28px 13px;
+}
+
+.sidebarSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebarTitle {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: normal;
+  color: #111827;
+}
+
+.sidebarButtons {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebarButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: normal;
+  color: #111827;
+  transition: all 0.2s ease;
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+.sidebarButton:hover {
+  color: #1E40AF;
+}
+
+.sidebarButton.active {
+  border-color: #1E40AF;
+}
+
+.content {
+  flex-grow: 1;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  overflow-y: scroll;
+  direction: rtl;
+  height: calc(100vh - 57px - 68px);
+  padding: 28px 25px;
+}
+
+.content>* {
+  direction: ltr;
+}
+
+.content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.content::-webkit-scrollbar-track {
+  border-right: 1px solid #E5E7EB;
+}
+
+.content::-webkit-scrollbar-thumb {
+  position: absolute;
+  width: 4px;
+  background: #E5E7EB;
+  border-radius: 100px;
+}
+
+
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: normal;
+  color: #111827;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 15px;
+}
+
+.textSection {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.h2 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: normal;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: normal;
+  color: #111827;
+}
+
+.paragraph {
+  font-weight: 400;
+  font-size: 15px;
+  color: #111827;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.h4 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: normal;
+  color: #111827;
+}
+
+.link {
+  color: #1e40af;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.infoBlock {
+  background: rgba(245, 158, 11, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: normal;
+  color: #111827;
+}
+
+.textSectionItem {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: column;
+    padding: 0;
+    gap: 15px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+
+  .sidebarButtons {
+    padding-left: 13px;
+    gap: 15px;
+
+  }
+
+  .sidebarButton {
+    color: #3B82F6;
+    padding: 10px 0;
+  }
+
+  .sidebarButton:hover {
+    background: transparent;
+  }
+
+  .sidebarButton.active {
+    border: none;
+  }
+
+  .content {
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    padding-top: 25px;
+    gap: 20px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .sidebarTitle {
+    font-size: 13px;
+  }
+
+  .sidebarButton {
+    font-size: 13px;
+    padding: 0;
+  }
+
+  .active {
+    border: none;
+  }
+
+  .sidebarSection {
+    gap: 15px;
+  }
+
+  .h2 {
+    font-size: 16px;
+  }
+
+  .h3 {
+    font-size: 15px;
+  }
+
+  .h4 {
+    font-size: 14px;
+  }
+
+  .paragraph {
+    font-size: 13px;
+  }
+
+  .link {
+    font-size: 13px;
+  }
+
+  .header {
+    gap: 25px;
+  }
+
+  .textSection {
+    gap: 20px;
+  }
+
+  .step {
+    gap: 20px;
+  }
+
+  .infoBlock {
+    padding: 15px;
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  .sidebarButton:hover {
+    color: var(--text-hover-color);
+  }
+}

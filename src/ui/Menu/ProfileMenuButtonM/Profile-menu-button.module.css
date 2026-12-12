@@ -1,0 +1,44 @@
+.profileMenuButton {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  color: #3c4c61;
+  transition: color var(--transition-duration) ease;
+  height: 40px;
+}
+
+.icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity var(--transition-duration) ease;
+}
+
+.iconFilled {
+  opacity: 0;
+}
+
+.buttonTitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 133%;
+  color: #72859c;
+}
+
+.buttonTitle.active {
+  color: #0b1f3a;
+}
+
+.circle {
+  position: absolute;
+  top: -3px;
+  right: 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--red-1);
+}

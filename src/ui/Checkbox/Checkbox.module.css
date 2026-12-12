@@ -1,0 +1,67 @@
+.checkboxWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.input {
+  display: none;
+}
+
+.checkmark {
+  border: 1px solid var(--border-color, #dce3ec);
+  border-radius: var(--border-radius, 6px);
+  width: 20px;
+  height: 20px;
+  background: var(--inactive-bg-color, #f7f8fb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  transition: background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.checkboxWrapper:active .checkmark {
+  transform: scale(0.92);
+}
+
+.checkboxWrapper:hover .checkmark {
+  border-color: var(--hover-border-color, #B8C4D4);
+}
+
+.input:checked + .checkmark {
+  background: var(--active-bg-color, #365fd8);
+  border: none;
+}
+
+.checkboxWrapper:hover .input:checked + .checkmark {
+  background: var(--hover-bg-color, #2D52BE);
+}
+
+.checkmarkIcon {
+  color: white;
+  opacity: 0;
+  transform: scale(0.3) rotate(-15deg);
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+              opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input:checked + .checkmark .checkmarkIcon {
+  opacity: 1;
+  transform: scale(1) rotate(0deg);
+}
+
+.label {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #111827;
+}

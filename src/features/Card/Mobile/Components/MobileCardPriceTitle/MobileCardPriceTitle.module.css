@@ -1,0 +1,204 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.brandCapsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #eef1f2;
+  border-radius: 9999px;
+  padding: 2px 10px 2px 2px;
+  width: fit-content;
+  max-width: 100%;
+  height: auto;
+  min-height: 24px;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 133%;
+  color: #161c19;
+}
+
+.brandLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.brandLogoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brandTextGroup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.brandName {
+  font-size: 12px;
+  font-weight: 700;
+  color: #161C19;
+}
+
+.tagChevron {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  color: #161c19;
+  margin-bottom: 3px;
+}
+
+.article {
+  font-size: 12px;
+  font-weight: 700;
+  color: #161C19;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #161C19;
+  line-height: 147%;
+  margin: 0 0 5px 0;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 0;
+}
+
+.price {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 136%;
+  color: #161C19;
+}
+
+.priceDiscounted {
+  color: #161C19;
+}
+
+.oldPrice {
+  font-size: 15px;
+  font-weight: 400;
+  color: #7A8580;
+  text-decoration: line-through;
+  line-height: 22px;
+}
+
+.variantsWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.variantsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  width: 100%;
+}
+
+.variantsRow::-webkit-scrollbar {
+  display: none;
+}
+
+.variantBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #FFFFFF;
+  border: 1px solid #e1e6e3;
+  border-radius: 14px;
+  padding: 10px 10px 10px 3px;
+  width: 120px;
+  height: 44px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  flex-shrink: 0;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 133%;
+  color: #161c19;
+  box-sizing: border-box;
+}
+
+.variantBtnActive {
+  border: 1.25px solid #161c19;
+  border-radius: 14px;
+  padding: 10px 10px 10px 3px;
+  width: 112px;
+  height: 44px;
+}
+
+.variantImgWrapper {
+  width: 51px;
+  height: 38px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f4f5f5;
+}
+
+.variantImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.variantName {
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+.variantsFade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 66px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.9) 100%);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.outOfStock {
+  display: flex;
+  align-items: center;
+  margin-top: 3px;
+}
+
+.outOfStockText {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 22px;
+  color: #7a8580;
+}

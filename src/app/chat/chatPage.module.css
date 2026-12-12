@@ -1,0 +1,14 @@
+.pageContainer {
+  position: fixed;
+  inset: var(--test-stand-height, 0px) 0 0;
+  width: 100%;
+  height: calc(100% - var(--test-stand-height, 0px));
+  height: calc(100dvh - var(--test-stand-height, 0px));
+  max-height: calc(100dvh - var(--test-stand-height, 0px));
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overscroll-behavior: none;
+  z-index: 100;
+}

@@ -1,0 +1,46 @@
+.gridContainer {
+  width: 100%;
+  flex: 1;
+  min-height: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-content: start;
+  gap: 8px;
+  row-gap: 24px;
+  padding: 20px 16px calc(24px + 74px) 16px;
+  margin-bottom: -74px;
+  box-sizing: border-box;
+  margin-top: 0;
+  background-color: #FFFFFF;
+}
+
+.loadMarker { height: 20px; grid-column: 1 / -1; }
+
+.emptyState {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 16px;
+  font-family: 'Onest', sans-serif;
+  color: #7A8580;
+  font-size: 14px;
+}
+
+@media (min-width: 1025px) {
+  .gridContainer {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    min-height: 0;
+    gap: 24px 14px;
+    padding: 18px 0 0;
+    margin: 0;
+    background: transparent;
+  }
+
+  .emptyState {
+    border-radius: var(--desktop-panel-radius);
+    background: var(--desktop-panel-background);
+  }
+}
+
+@media (1025px <= width <= 1200px) {
+  .gridContainer { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

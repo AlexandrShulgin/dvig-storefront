@@ -1,0 +1,48 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Фильтры",
+      "slug": "filters",
+      "children": []
+    }
+  ],
+  "products": [
+    {
+      "id": 100,
+      "sku": "TEST-DVIG-100",
+      "name": "Тестовый масляный фильтр",
+      "slug": "test-oil-filter",
+      "brand": {
+        "id": 1,
+        "name": "DVIG",
+        "slug": "dvig"
+      },
+      "categoryId": 1,
+      "partTypeId": 1,
+      "used": false,
+      "original": true,
+      "inStock": true,
+      "price": 1200
+    },
+    {
+      "id": 101,
+      "sku": "TEST-DVIG-101",
+      "name": "Тестовый воздушный фильтр",
+      "slug": "test-air-filter",
+      "brand": {
+        "id": 1,
+        "name": "DVIG",
+        "slug": "dvig"
+      },
+      "categoryId": 1,
+      "partTypeId": 1,
+      "used": false,
+      "original": true,
+      "inStock": true,
+      "price": 900
+    }
+  ],
+  "count": 2,
+  "inStock": 2
+}

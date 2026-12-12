@@ -1,0 +1,123 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 15, 13, 0.34);
+  z-index: 10000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.overlayVisible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 430px;
+  background: #FFFFFF;
+  border-radius: 28px 28px 0 0;
+  box-shadow: 0 -8px 24px -14px rgba(11, 15, 13, 0.14), 0 -2px 6px -3px rgba(11, 15, 13, 0.07);
+  padding: 10px 16px max(14px, env(safe-area-inset-bottom, 14px)) 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  transform: translateY(100%);
+  transition: transform 0.3s cubic-bezier(0.32, 0.72, 0, 1);
+  will-change: transform;
+}
+
+.sheetVisible {
+  transform: translateY(0);
+}
+
+.handleBar {
+  width: 38px;
+  height: 4px;
+  border-radius: 9999px;
+  background: #E1E6E3;
+  flex-shrink: 0;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.textBlock {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  margin: 0;
+  font-family: 'Onest', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  color: #161C19;
+}
+
+.description {
+  margin: 0;
+  font-family: 'Onest', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+}
+
+.link {
+  color: #007AFF;
+  text-decoration: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  transition: opacity 0.15s ease;
+}
+
+.link:hover {
+  text-decoration: underline;
+  opacity: 0.85;
+}
+
+.acceptButton {
+  width: 100%;
+  height: 48px;
+  background: #161C19;
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  color: #FFFFFF;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.acceptButton:hover {
+  background: #252e2a;
+}
+
+.acceptButton:active {
+  opacity: 0.85;
+}

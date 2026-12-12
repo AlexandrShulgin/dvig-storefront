@@ -1,0 +1,82 @@
+.container {
+  display: flex;
+  align-items: center;
+  height: 54px;
+  border-radius: 10px;
+  padding: 8px 10px;
+  position: relative;
+  margin-bottom: 8px;
+  max-width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: fit-content;
+  min-width: 110px;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.container:active {
+  opacity: 0.85;
+  transform: scale(0.98);
+}
+
+.userVariant {
+  background-color: #CDEFC6;
+}
+
+.opponentVariant {
+  background-color: #EEF1F2;
+}
+
+.line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  flex-shrink: 0;
+}
+
+.userVariant .line {
+  background-color: #34C759;
+}
+
+.opponentVariant .line {
+  background-color: #161C19;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  overflow: hidden;
+  min-width: 0;
+  width: 100%;
+  height: 38px;
+}
+
+.name {
+  font-family: 'Onest', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 20px;
+  height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.text {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  height: 18px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="56.000000" height="56.000000" fill="none" customFrame="#000000">
+	<defs>
+		<g id="pixso_custom_effect_6">
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(11,15,13)" fill-opacity="0.119999997" effectType="dropShadow" stdDeviation="24" radius="-8" />
+			<effect x="0.000000" y="0.000000" visibility="visible" fill="rgb(11,15,13)" fill-opacity="0.0599999987" effectType="dropShadow" stdDeviation="6" radius="-1" />
+		</g>
+		<filter id="filter_6" width="56.000000" height="56.000000" x="0.000000" y="0.000000" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_6)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="-0.000000" dy="-0.000000" in="hardAlpha" />
+			<feMorphology radius="8" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="8" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="out" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0588235 0 0 0 0 0.0509804 0 0 0 0.12 0 " />
+			<feBlend result="effect_dropShadow_1" in2="BackgroundImageFix" mode="normal" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="-0.000000" dy="-0.000000" in="hardAlpha" />
+			<feMorphology radius="1" operator="erode" />
+			<feOffset dx="0.000000" dy="0.000000" />
+			<feGaussianBlur stdDeviation="2" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="out" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0588235 0 0 0 0 0.0509804 0 0 0 0.06 0 " />
+			<feBlend result="effect_dropShadow_2" in2="effect_dropShadow_1" mode="normal" />
+			<feBlend result="shape" in="SourceGraphic" in2="effect_dropShadow_2" mode="normal" />
+		</filter>
+		<clipPath id="clipPath_22">
+			<rect width="24.000000" height="24.000000" x="16.000000" y="16.000000" rx="12.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_23">
+			<rect width="8.000000" height="8.000000" x="24.000000" y="24.000000" rx="4.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<g id="Frame 2488" filter="url(#filter_6)" customFrame="url(#clipPath_22)">
+		<rect id="Frame 2488" width="24.000000" height="24.000000" x="16.000000" y="16.000000" rx="12.000000" fill="rgb(255,59,48)" />
+		<g id="Frame 2489" clip-path="url(#clipPath_23)" customFrame="url(#clipPath_23)">
+			<rect id="Frame 2489" width="8.000000" height="8.000000" x="24.000000" y="24.000000" rx="4.000000" fill="rgb(255,255,255)" />
+		</g>
+		<rect id="Frame 2488" width="22.000000" height="22.000000" x="17.000000" y="17.000000" rx="11.000000" stroke="rgb(255,255,255)" stroke-width="2.000000" />
+	</g>
+</svg>

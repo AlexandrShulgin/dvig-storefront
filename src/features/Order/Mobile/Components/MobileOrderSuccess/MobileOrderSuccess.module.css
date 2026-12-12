@@ -1,0 +1,140 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: #F4F5F5;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding-bottom: 80px;
+}
+
+.cardSuccess {
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 14px 16px 40px 16px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.headerBar {
+  display: flex;
+  align-items: center;
+  height: 30px;
+  width: 100%;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: #161C19;
+}
+
+.successContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  gap: 12px;
+  width: 100%;
+  text-align: center;
+}
+
+.successIconWrap {
+  width: 58px;
+  height: 58px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.successTexts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+}
+
+.successTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  color: #161C19;
+  margin: 0;
+  text-align: center;
+}
+
+.orderNumberBlock {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 14px;
+  color: #5E686C;
+  margin: 2px 0 4px 0;
+}
+
+.orderNumberLabel {
+  color: #5E686C;
+}
+
+.orderNumber {
+  font-weight: 600;
+  color: #161C19;
+}
+
+.successDesc {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+  margin: 0;
+  max-width: 329px;
+  text-align: center;
+}
+
+.descLink {
+  color: #161C19;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.descLink:hover {
+  opacity: 0.8;
+}
+
+.cardRecommended {
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 16px 16px 20px 16px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.recommendedTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #161C19;
+  margin: 0 0 14px 0;
+}
+
+.recommendedGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 8px;
+  row-gap: 24px;
+  width: 100%;
+}

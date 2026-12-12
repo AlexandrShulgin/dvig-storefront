@@ -1,0 +1,374 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(11, 15, 13, 0.34);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.backdrop.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.modalWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modalWrapper.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+.closeButton {
+  width: 34px;
+  height: 34px;
+  border-radius: 28px;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 18px;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+  user-select: none;
+}
+
+.closeButton:hover {
+  background-color: #F4F5F5;
+}
+
+.closeButton:active {
+  transform: scale(0.94);
+}
+
+.modalCard {
+  width: 430px;
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 24px 28px;
+  box-sizing: border-box;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.title {
+  font-family: 'Onest', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+  padding: 0;
+}
+
+.subtitle {
+  font-family: 'Onest', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  margin: 0;
+  padding: 0;
+}
+.fieldsStack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.inputRow {
+  width: 100%;
+  height: 48px;
+  border-bottom: 1px solid #E1E6E3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  position: relative;
+  transition: border-color 0.15s ease;
+  cursor: text;
+}
+
+.inputRow:focus-within,
+.inputRowFocused,
+.inputRowActive {
+  border-bottom-color: #161C19 !important;
+}
+
+.inputRowError,
+.inputRowError:focus-within {
+  border-bottom-color: #FF3B30 !important;
+}
+
+.inputLeft {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
+
+.phonePrefix {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  user-select: none;
+  pointer-events: none;
+  flex-shrink: 0;
+  margin-right: 4px;
+}
+
+.asteriskIcon {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.nativeInput {
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  padding: 0;
+}
+
+.nativeInput::placeholder {
+  color: #7A8580;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.inputLabel {
+  font-family: 'Onest', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #7A8580;
+  white-space: nowrap;
+  pointer-events: none;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.clearBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  transition: opacity 0.15s ease;
+}
+
+.clearBtn:hover {
+  opacity: 0.8;
+}
+.errorText {
+  font-family: 'Onest', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #FF3B30;
+  margin-top: 6px;
+}
+
+.smsFooter {
+  display: flex;
+  flex-direction: column;
+  margin-top: 18px;
+}
+
+.timerText {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #7A8580;
+}
+
+.resendBtn {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: left;
+  transition: opacity 0.15s ease;
+}
+
+.resendBtn:hover {
+  opacity: 0.75;
+}
+
+.resendBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.socialsRow {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.socialBtn {
+  flex: 1;
+  height: 42px;
+  background-color: #EEF1F2;
+  border-radius: 9999px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  user-select: none;
+  padding: 0 16px;
+}
+
+.socialBtn:hover {
+  background-color: #E5EAEC;
+}
+
+.socialBtn:active {
+  background-color: #DDE2E5;
+}
+
+.socialIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.socialBtnText {
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  white-space: nowrap;
+}
+
+.submitBtn {
+  width: 100%;
+  height: 48px;
+  background-color: #161C19;
+  color: #FFFFFF;
+  border-radius: 16px;
+  border: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: #252D29;
+}
+
+.submitBtn:active:not(:disabled) {
+  background-color: #0B0F0D;
+}
+
+.submitBtn:disabled {
+  background-color: #303B34;
+  cursor: not-allowed;
+  opacity: 0.8;
+}

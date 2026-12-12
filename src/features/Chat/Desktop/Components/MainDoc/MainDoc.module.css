@@ -1,0 +1,120 @@
+.wrapper {
+  display: flex;
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.fromMe {
+  justify-content: flex-end;
+}
+
+.toMe {
+  justify-content: flex-start;
+}
+
+.blobContainer {
+  position: relative;
+  width: fit-content;
+}
+
+.blobContainer:hover :global(.swipe-indicator) {
+  opacity: 1;
+  visibility: visible;
+}
+
+.container {
+  position: relative;
+  width: fit-content;
+  min-width: 200px;
+  max-width: 304px;
+  height: 64px;
+  padding: 10px 14px 10px 12px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 1px 2px 0 rgba(11, 15, 13, 0.06);
+  box-sizing: border-box;
+}
+
+.fromMe .container {
+  background-color: #D9FDD3;
+}
+
+.toMe .container {
+  background-color: #FFFFFF;
+}
+
+.iconContainer {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background-color: #34C759;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fromMe .iconContainer {
+  background-color: #34C759;
+}
+
+.toMe .iconContainer {
+  background-color: #007AFF;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  padding-right: 48px;
+}
+
+.fileName {
+  font-family: 'Onest', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fileSize {
+  font-family: 'Onest', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #5E686C;
+  margin-top: 2px;
+}
+
+.meta {
+  position: absolute;
+  bottom: 6px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.time {
+  font-family: 'Onest', sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 16px;
+  color: #7A8580;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+}
+
+.status svg {
+  display: block;
+}

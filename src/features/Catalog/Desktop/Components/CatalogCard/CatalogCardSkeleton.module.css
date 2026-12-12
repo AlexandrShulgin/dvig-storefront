@@ -1,0 +1,147 @@
+.card {
+  background-color: white;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+.gridMode {
+  width: 236px;
+  max-width: 236px;
+  height: 299px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+.gridImage {
+  width: 236px;
+  height: 177px;
+  border-radius: 16px;
+  background-color: #F4F5F5;
+  flex-shrink: 0;
+}
+
+.gridContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 236px;
+  height: 112px;
+  box-sizing: border-box;
+}
+
+.gridPrice {
+  width: 86px;
+  height: 26px;
+  border-radius: 4px;
+}
+
+.gridBrand {
+  width: 75px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.nameWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 40px;
+  justify-content: center;
+}
+
+.nameLine {
+  height: 14px;
+  border-radius: 4px;
+}
+
+.deliveryLine {
+  width: 94px;
+  height: 18px;
+  border-radius: 4px;
+}
+.listMode {
+  display: flex !important;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  max-width: 1120px;
+  min-width: 0;
+  height: 173px;
+  padding: 0 !important;
+}
+
+.listImage {
+  width: 230px;
+  height: 173px;
+  min-width: 230px;
+  border-radius: 16px;
+  background-color: #F4F5F5;
+  flex-shrink: 0;
+}
+
+.listContent {
+  width: 100%;
+  max-width: 866px;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 173px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 32px;
+  padding-top: 6px;
+}
+
+.listMiddle {
+  width: 100%;
+  max-width: 606px;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 152px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.listTitle {
+  width: 70%;
+  height: 22px;
+  border-radius: 6px;
+}
+
+.listDescriptionWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.listDescriptionLine {
+  height: 14px;
+  border-radius: 4px;
+}
+
+.listDeliverySkeleton {
+  width: 160px;
+  height: 16px;
+  border-radius: 4px;
+  margin-top: auto;
+}
+
+.listRight {
+  width: 180px;
+  height: 167px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: auto;
+}
+
+.listPrice {
+  width: 90px;
+  height: 28px;
+  border-radius: 6px;
+}

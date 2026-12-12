@@ -1,0 +1,112 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+}
+
+.title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  color: #111827;
+}
+
+.inputsRow {
+  display: flex;
+  gap: 8px;
+}
+
+.inputWrapper {
+  flex: 1;
+  height: 44px;
+  background: #F1F4F8;
+  border-radius: 12px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: text;
+}
+
+.inputLabel {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #7A8580;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #7A8580;
+  padding: 0;
+  min-width: 0;
+  transition: color 0.15s ease;
+}
+
+.currencySymbol {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #7A8580;
+  transition: color 0.15s ease;
+}
+
+.inputWrapper:focus-within .inputLabel,
+.inputWrapper:focus-within .input,
+.inputWrapper:focus-within .currencySymbol,
+.input:focus {
+  color: #161C19;
+}
+
+.input::placeholder {
+  color: #7A8580;
+}
+
+.input:focus::placeholder {
+  color: #161C19;
+}
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.applyButton {
+  width: 100%;
+  height: 48px;
+  background: #111827;
+  border-radius: 12px;
+  border: none;
+  color: #FFFFFF;
+  font-family: var(--font-family);
+  font-weight: 500 !important;
+  font-size: 15px;
+  line-height: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

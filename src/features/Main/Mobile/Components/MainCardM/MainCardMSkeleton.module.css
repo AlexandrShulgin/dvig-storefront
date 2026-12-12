@@ -1,0 +1,81 @@
+.card {
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  background-color: #F4F5F5;
+  overflow: hidden;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  height: 24px;
+}
+
+.price {
+  width: 90px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.detailsCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brandTitleRow {
+  display: flex;
+  align-items: center;
+  min-height: 16px;
+}
+
+.brand {
+  width: 110px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.nameWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 32px;
+  min-height: 32px;
+  max-height: 32px;
+  justify-content: center;
+}
+
+.nameLine {
+  height: 12px;
+  border-radius: 4px;
+}
+
+.cityRow {
+  display: flex;
+  align-items: center;
+  min-height: 16px;
+}
+
+.city {
+  width: 80px;
+  height: 12px;
+  border-radius: 4px;
+}

@@ -1,0 +1,40 @@
+.mainBlock {
+  width: 100%;
+  max-width: var(--page-max-width);
+  margin: 40px auto 0 auto;
+  box-sizing: border-box;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.titleText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  column-gap: 14px;
+  row-gap: 28px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1200px) {
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 950px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

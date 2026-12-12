@@ -1,0 +1,386 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ffffff;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideFromRight {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  padding: 0 16px 24px;
+  animation: slideFromRight 0.3s ease-out;
+  background-color: #ffffff;
+}
+
+.header {
+  padding-top: 12px;
+}
+
+.titleBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 28px;
+}
+
+.leftHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.backButton,
+.closeButton {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: #111827;
+}
+
+.searchContainer {
+  margin-top: 24px;
+  height: 44px;
+  background: #f1f4f8;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  gap: 8px;
+}
+
+.searchInput {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  height: 100%;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+  caret-color: #111827;
+  transform: scale(1) !important;
+}
+
+.searchInput::placeholder {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #98a2b3;
+}
+
+.clearButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 24px;
+  margin-left: -16px;
+  margin-right: -16px;
+  margin-bottom: 48px;
+}
+
+.contentModel {
+  margin-top: 27px;
+}
+
+.brandsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brandItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.brandItem:active {
+  background: #f1f4f8;
+}
+
+.brandInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brandIcon {
+  width: 44px;
+  height: 44px;
+  background: #f7f8fb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.brandIcon img,
+.brandIcon svg {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.brandName {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+}
+
+.chevron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111827;
+  opacity: 0.8;
+}
+
+.spinnerWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.noResults {
+  text-align: center;
+  padding: 40px 20px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: #98a2b3;
+}
+.allPartsItem {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 16px;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+  margin-top: 8px;
+  margin-bottom: 11px;
+  cursor: pointer;
+}
+
+.modelsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modelItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+  padding: 0 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.modelItem:active {
+  background: #f1f4f8;
+}
+
+.modelName {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+}
+.generationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.genItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.genItem:active {
+  background: #f1f4f8;
+}
+
+.genInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.genName {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+}
+
+.genSubtitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 123%;
+  color: #667085;
+}
+
+.allPartsItemGen {
+  margin-bottom: 9px;
+}
+.chevronExpanded {
+  transform: rotate(180deg);
+}
+
+.bodyStylesList {
+  position: relative;
+  padding-left: 20px;
+  margin-top: -12px;
+  margin-bottom: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.bodyStylesList::before {
+  content: "";
+  z-index: 1;
+  background-color: #e5e7eb;
+  width: 1px;
+  position: absolute;
+  top: -8px;
+  bottom: 25px;
+  left: 16px;
+  height: var(--branch-height, 150px);
+}
+
+.bodyItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 50px;
+  padding-left: 15px;
+  cursor: pointer;
+  position: relative;
+}
+.bodyItem::before {
+  content: "";
+  z-index: 1;
+  background-color: #e5e7eb;
+  width: 13px;
+  height: 1px;
+  position: absolute;
+  top: 50%;
+  left: -4px;
+}
+
+.radioCircle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1.5px solid #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  z-index: 2;
+  transition: all 0.2s ease;
+}
+
+.bodyItemActive .radioCircle {
+  border-color: #111827;
+  transform: scale(1.1);
+}
+
+.bodyItemActive .radioCircleInner {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.radioCircleInner {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #111827;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.bodyName {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #111827;
+}

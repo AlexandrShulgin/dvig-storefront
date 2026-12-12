@@ -1,0 +1,410 @@
+.container {
+  background: #F4F5F5;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 70px;
+}
+
+.topCard {
+  background: #FFFFFF;
+  border-radius: 0 0 28px 28px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.topCardWithItems {
+  padding: 14px 16px 16px 16px;
+  gap: 0;
+}
+
+.topCardEmpty {
+  padding: 14px 16px 0 16px;
+  gap: 0;
+}
+
+.topHeaderRow {
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.headerSpacer {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.topTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0;
+  text-align: center;
+  flex: 1;
+}
+
+.searchBtn {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.filtersBar {
+  margin-top: 24px !important;
+}
+
+.favContentCol {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.favGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 8px;
+  row-gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+.emptyCardBox {
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.emptyTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  color: #161C19;
+  margin: 0;
+}
+
+.emptySubtitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #161C19;
+  margin: 0;
+  max-width: 224px;
+  text-align: center;
+  white-space: pre-line;
+}
+
+.secondCard {
+  background: #FFFFFF;
+  border-radius: 28px;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.recSection {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.recTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  color: #161C19;
+  margin: 0;
+  padding: 0 16px;
+}
+
+.recGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 8px;
+  row-gap: 24px;
+  padding: 0 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.footer {
+  padding: 0 16px 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.footerLinksRow {
+  display: flex;
+  gap: 32px;
+}
+
+.footerLinksCol {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footerLink {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  text-decoration: none;
+}
+
+.footerLink:hover {
+  text-decoration: underline;
+}
+
+.footerLinkBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  cursor: pointer;
+  text-align: left;
+}
+
+.footerLinkBtn:hover {
+  text-decoration: underline;
+}
+
+.footerDescGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footerDescText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #7A8580;
+  margin: 0;
+}
+
+.footerLegalGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footerLegalText {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #7A8580;
+}
+
+.footerLegalLink {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #7A8580;
+  text-decoration: none;
+}
+
+.footerLegalLink:hover {
+  text-decoration: underline;
+}
+
+.footerSocialsRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.socialBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+}
+.searchContainer {
+  background: #FFFFFF;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  padding: 14px 0 70px 0;
+}
+
+.searchHeader {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #FFFFFF;
+}
+
+.backBtn {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.searchPill {
+  flex: 1;
+  height: 42px;
+  background: #EEF1F2;
+  border-radius: 9999px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.searchInput {
+  flex: 1;
+  height: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  padding: 0;
+}
+
+.searchInput::placeholder {
+  color: #7A8580;
+}
+
+.clearBtn {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.searchResultsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 8px;
+  row-gap: 24px;
+  padding: 0 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.searchEmptyText {
+  padding: 40px 16px;
+  text-align: center;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 15px;
+  color: #7A8580;
+}
+
+@media (min-width: 1025px) {
+  .container, .searchContainer {
+    width: 100vw;
+    min-height: 55vh;
+    padding: 32px var(--desktop-page-gutter) 48px;
+    background: transparent;
+    gap: 0;
+  }
+
+  .topCard, .searchHeader, .searchResultsGrid, .searchEmptyText {
+    width: 100%;
+    max-width: var(--page-max-width);
+    margin-inline: auto;
+  }
+
+  .topCard { padding: 0; background: transparent; }
+  .topHeaderRow { height: auto; }
+  .headerSpacer { display: none; }
+  .topTitle { font-size: var(--desktop-page-title); line-height: 1.15; text-align: left; }
+  .searchHeader { position: static; padding: 0; }
+  .searchBtn {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--desktop-panel-border);
+    border-radius: 14px;
+  }
+  .searchBtn:hover { background: var(--desktop-panel-background); }
+
+  .favGrid, .searchResultsGrid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 14px;
+    padding: 0;
+  }
+
+  .emptyCardBox {
+    min-height: 210px;
+    margin-top: 24px;
+    background: var(--desktop-panel-background);
+    border-radius: var(--desktop-panel-radius);
+  }
+}
+
+@media (1025px <= width <= 1200px) {
+  .favGrid, .searchResultsGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

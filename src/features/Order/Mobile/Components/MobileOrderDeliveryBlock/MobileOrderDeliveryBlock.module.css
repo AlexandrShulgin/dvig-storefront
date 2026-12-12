@@ -1,0 +1,100 @@
+.section {
+  padding: 0 16px;
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tabsControl {
+  height: 44px;
+  background-color: rgba(238, 241, 242, 1);
+  border-radius: 9999px;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tab {
+  flex: 1;
+  height: 38px;
+  border: none;
+  background: transparent;
+  border-radius: 9999px;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(122, 133, 128, 1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: none;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.activeTab {
+  background-color: #FFFFFF;
+  color: rgba(22, 28, 25, 1);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0px 1px 3px 0px rgba(11, 15, 13, 0.08);
+}
+
+.optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.optionRow {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.optionLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.optionTitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: rgba(22, 28, 25, 1);
+}
+
+.recipientTextGroup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+}
+
+.recipientName {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: rgba(22, 28, 25, 1);
+}
+
+.recipientSubtitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: rgba(94, 104, 108, 1);
+}

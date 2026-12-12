@@ -1,0 +1,129 @@
+.categoriesHero {
+  width: 100%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+}
+
+.title {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 128%;
+  color: #161c19;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 133%;
+  color: #7a8580;
+  margin-top: 3px;
+  margin-bottom: 2px;
+}
+
+.tilesWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.tilesRow {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.tile {
+  display: block;
+  height: 100px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background-color: #f4f5f5;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  transition: background-color 0.15s ease;
+}
+
+.tile:hover {
+  background-color: #EEF1F2;
+}
+
+.tile:active {
+  background-color: #E2E6E8;
+}
+
+.tileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+.tileIllustration {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 56%;
+  height: 100%;
+  object-fit: contain;
+  object-position: right bottom;
+  pointer-events: none;
+}
+
+.tileTitle {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  right: 16px;
+  text-align: left;
+  color: #161c19;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.wrappedTitle {
+  max-width: 62%;
+}
+
+.cutout {
+  position: absolute;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+
+.categoriesIcon {
+  position: absolute;
+  right: 3px;
+  top: 30px;
+  width: 44%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+
+.categoriesIcon i {
+  aspect-ratio: 1;
+  border-radius: 24%;
+  background: linear-gradient(145deg, #f8f8f8, #d4d4d4 72%, #c1c1c1);
+  box-shadow: inset 1px 2px 3px #ffffffcc, inset -2px -2px 4px #8883, 0 2px 3px #0002;
+}
+
+.categoriesIcon i:nth-child(2) {
+  background: linear-gradient(145deg, #e1e2e3, #a4a7aa);
+}

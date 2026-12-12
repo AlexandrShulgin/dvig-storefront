@@ -1,0 +1,161 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 170px;
+  cursor: pointer;
+  background-color: transparent;
+  gap: 8px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 170px;
+  height: 128px;
+  background-color: #F4F5F5;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.image {
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.noPhotoPlaceholder {
+  width: 100%;
+  height: 100%;
+  background-color: #F4F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+}
+
+.infoArea {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 170px;
+}
+
+.price {
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #161C19;
+}
+
+.promoPrice {
+  color: #E0145E;
+}
+
+.contentCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #161C19;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.brandName {
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #161C19;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4px;
+  height: 6px;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.articleName {
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #161C19;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.detailsCol {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+  height: 36px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.locationRow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 18px;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.statusLocal {
+  background-color: #00A97A;
+}
+
+.statusDelivery {
+  background-color: #5E686C;
+}
+
+.locationText {
+  font-family: var(--font-family, 'Onest', sans-serif);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #5E686C;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

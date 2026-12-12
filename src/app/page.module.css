@@ -1,0 +1,28 @@
+.pageWrapper {
+  padding: 196px var(--desktop-page-gutter) 0;
+  width: 100vw;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.page {
+  width: 100%;
+  height: 100%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .pageWrapper {
+    padding-top: 160px;
+    padding-left: 0;
+    padding-right: 0;
+    width: 100%;
+  }
+}
+
+.pageWrapperCard {
+  padding-top: 100px;
+}

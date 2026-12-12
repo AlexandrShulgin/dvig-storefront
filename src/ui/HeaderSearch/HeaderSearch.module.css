@@ -1,0 +1,659 @@
+.searchBackdrop {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(11, 15, 13, 0.34);
+  z-index: 1005;
+  cursor: pointer;
+}
+
+.headerSearchContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 200px;
+  height: 44px;
+}
+
+.headerSearchContainerActive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: auto;
+  z-index: 1010;
+}
+
+.headerSearchContainerFiltersMode {
+  background: #FFFFFF;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(11, 15, 13, 0.12);
+  overflow: hidden;
+}
+
+.inputContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 14px;
+  background: #EEF1F2;
+  transition: background-color 0.15s ease, border-radius 0.2s ease;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.inputContainerActive {
+  background: #FFFFFF;
+}
+
+.inputContainerFiltersMode {
+  background: #FFFFFF;
+  border-radius: 14px 14px 0 0;
+}
+
+.inputContainerWithChips {
+  height: 92px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 44px;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.breadcrumbsGroup {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  height: 22px;
+  z-index: 3;
+}
+
+.breadcrumbsGroupActive {
+  cursor: pointer;
+}
+.searchIconLeft {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: #7A8580;
+  flex-shrink: 0;
+}
+
+.breadcrumbChevron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  color: #7A8580;
+  flex-shrink: 0;
+  opacity: 0;
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  transform: translateX(-4px);
+  transition: opacity 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              max-width 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              margin-left 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.breadcrumbsGroupActive .breadcrumbChevron {
+  opacity: 1;
+  max-width: 18px;
+  margin-left: 4px;
+  transform: translateX(0);
+}
+
+.breadcrumbDivider {
+  width: 1px;
+  height: 22px;
+  background-color: #E1E6E3;
+  flex-shrink: 0;
+  opacity: 0;
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  transform: scaleY(0.6);
+  transition: opacity 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              max-width 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              margin-left 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.breadcrumbsGroupActive .breadcrumbDivider {
+  opacity: 1;
+  max-width: 1px;
+  margin-left: 10px;
+  transform: scaleY(1);
+}
+.headerSearchInput {
+  width: 100%;
+  height: 44px;
+  border-radius: 14px;
+  padding: 0 48px 0 48px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  box-sizing: border-box;
+  transition: padding-left 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              padding-right 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.headerSearchInputFiltersMode {
+  padding-left: 112px;
+  padding-right: 48px;
+}
+
+.headerSearchInputWithClear {
+  padding-right: 48px;
+}
+
+.headerSearchInputWithClear.headerSearchInputFiltersMode {
+  padding-right: 48px;
+}
+
+.headerSearchInput::placeholder {
+  color: #7A8580;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 400;
+}
+.clearButton {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 5;
+  padding: 0;
+  width: 18px;
+  height: 18px;
+  color: #7A8580;
+  transition: opacity 0.15s ease;
+}
+
+.clearButtonFiltersMode {
+  right: 18px;
+}
+
+.clearButton:hover {
+  opacity: 0.75;
+}
+.filterTrigger {
+  position: absolute;
+  top: 50%;
+  left: calc(100% - 38px);
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 4;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  color: #515552;
+  transition: left 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+              color 0.2s ease,
+              opacity 0.2s ease,
+              visibility 0.2s ease;
+}
+
+.filterTriggerFiltersMode {
+  left: 81px;
+  color: #161C19;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+.filterTriggerHidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.filterTrigger:hover {
+  opacity: 0.7;
+}
+
+.chipsBar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 48px;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.chipsScroll {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  width: 100%;
+  height: 100%;
+  padding: 0 16px;
+  box-sizing: border-box;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-x;
+}
+
+.chipsScroll:active {
+  cursor: grabbing;
+}
+
+.chipsScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  border-radius: 9999px;
+  padding: 6px 12px;
+  background: #EEF1F2;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  transition: background-color 0.12s ease;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.chip:hover {
+  background: #E5EAEC;
+}
+
+.chipActive {
+  background: #E5EAEC;
+}
+
+.searchResultsDropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  width: 100%;
+  max-width: 100%;
+  background: #FFFFFF;
+  border-radius: 14px;
+  padding: 8px;
+  box-sizing: border-box;
+  z-index: 1010;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.queriesList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.queryItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color 0.12s ease;
+}
+
+.queryItem:hover {
+  background-color: #F4F5F5;
+}
+
+.queryText {
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.queryText strong {
+  font-weight: 600;
+  color: #161C19;
+}
+.removeHistoryButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: #7A8580;
+  transition: opacity 0.15s ease, color 0.15s ease;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+
+.removeHistoryButton:hover {
+  color: #161C19;
+}
+.brandsList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.brandItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 60px;
+  border-radius: 14px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color 0.12s ease;
+}
+
+.brandItem:hover {
+  background-color: #F4F5F5;
+}
+
+.brandLogoContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.brandLogo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brandLogoPlaceholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  background: #EEF1F2;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 700;
+  color: #161C19;
+}
+
+.brandTextColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+}
+
+.brandName {
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #161C19;
+}
+.brandLabel {
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #5E686C;
+}
+
+.filtersDropdown {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 0 0 14px 14px;
+  box-sizing: border-box;
+  animation: fadeInDown 0.25s ease-out;
+}
+
+.filtersContent {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.filterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filterSectionTitle {
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #161C19;
+}
+
+.filterSectionHeaderWithAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filterAllButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.filterAllButton:hover {
+  opacity: 0.7;
+}
+
+.filterChipsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filterChip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid #E1E6E3;
+  background: transparent;
+  font-family: var(--font-family);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+  cursor: pointer;
+  user-select: none;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+}
+
+.filterChip:hover {
+  background: #F4F5F5;
+}
+
+.filterChipSelected {
+  border: 1.75px solid #161C19;
+  font-weight: 500;
+  color: #161C19;
+}
+
+.filterChipSelected:hover {
+  background: #F4F5F5;
+}
+
+.priceInputsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceInputBox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 180px;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 14px;
+  background: #EEF1F2;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.priceInputBox:hover {
+  background: #E8ECEE;
+}
+
+.priceInputBox:focus-within {
+  background: #FFFFFF;
+  box-shadow: 0 0 0 1.5px #161C19;
+}
+
+.priceInputPrefix {
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #7A8580;
+  user-select: none;
+}
+
+.priceInputField {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  box-sizing: border-box;
+}
+
+.priceInputField::placeholder {
+  color: #7A8580;
+}
+
+.filtersSubmitButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 44px;
+  border-radius: 14px;
+  background: #252D29;
+  color: #FFFFFF;
+  border: none;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  user-select: none;
+  margin-top: 0;
+}
+
+.filtersSubmitButton:hover {
+  background: #303B34;
+}
+
+.filtersSubmitButton:active {
+  background: #0B0F0D;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  .removeHistoryButton:hover {
+    color: var(--text-hover-color);
+  }
+}

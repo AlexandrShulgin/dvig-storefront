@@ -1,0 +1,119 @@
+.container {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 370px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 2px 0;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.item {
+  height: 40px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 0;
+  transition: background-color 0.15s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+  text-align: left;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.item:first-child {
+  margin-top: -2px;
+  height: 42px;
+  padding-top: 2px;
+}
+
+.item:last-child {
+  margin-bottom: -2px;
+  height: 42px;
+  padding-bottom: 2px;
+}
+
+.item:only-child {
+  margin-top: -2px;
+  margin-bottom: -2px;
+  height: 44px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.item:hover {
+  background-color: #F4F5F5;
+}
+
+.item:active {
+  background-color: #E7E9E8;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #161C19;
+}
+
+.sellerAvatar {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  object-fit: cover;
+  display: block;
+}
+
+.sellerAvatarFallback {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.thumbImg {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  object-fit: cover;
+  display: block;
+  background-color: #F4F5F5;
+}
+
+.label {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-grow: 1;
+}
+
+.dangerItem {
+  color: #161C19;
+}
+
+.dangerItem:hover {
+  background-color: #F4F5F5;
+}

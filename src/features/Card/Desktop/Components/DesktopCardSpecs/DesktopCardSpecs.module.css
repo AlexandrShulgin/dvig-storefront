@@ -1,0 +1,69 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.title {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  color: #161C19;
+  margin: 0;
+}
+
+.columnsGrid {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.specRow {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+  width: 100%;
+}
+
+.specLabel {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5E686C;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.specDots {
+  flex: 1;
+  min-width: 8px;
+  height: 14px;
+  border-bottom: 1.5px dotted #D9DEDA;
+  margin: 0 4px;
+}
+
+.specValue {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+  flex-shrink: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+}

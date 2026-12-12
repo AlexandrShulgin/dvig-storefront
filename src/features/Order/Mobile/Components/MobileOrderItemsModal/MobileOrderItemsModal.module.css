@@ -1,0 +1,141 @@
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  background-color: #f3f4f6;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.itemImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.countBadge {
+  position: absolute;
+  bottom: -3px;
+  right: -3px;
+  background: #fff;
+  border: 1px solid #dce3ec;
+  border-radius: 9999px;
+  padding: 0px 4px;
+  font-family: var(--font-family);
+  font-size: 10px;
+  font-weight: 500;
+  color: #111827;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  box-sizing: border-box;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.itemName {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  color: #111827;
+  line-height: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.itemPrice {
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  line-height: 20px;
+}
+
+.closeButton {
+  width: 100%;
+  height: 48px;
+  background-color: #111827;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 500 !important;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.closeButton:active {
+  opacity: 0.8;
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(235, 237, 238, 0.9) 25%,
+    rgba(245, 246, 247, 0.95) 50%,
+    rgba(235, 237, 238, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.imageSkeleton {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.nameSkeleton {
+  width: 80%;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.priceSkeleton {
+  width: 60px;
+  height: 16px;
+  border-radius: 4px;
+  margin-top: 4px;
+}

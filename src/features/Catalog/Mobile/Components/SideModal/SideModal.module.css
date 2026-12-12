@@ -1,0 +1,101 @@
+.title {
+  margin: 0;
+  font-family: 'Onest', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 0;
+  color: #161C19;
+}
+
+.chipsContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.chip {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid #E1E6E3;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Onest', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #161C19;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  outline: none;
+  transition: border-color 0.15s ease, font-weight 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chipActive {
+  border: 1.75px solid #161C19;
+  font-weight: 600;
+}
+
+.buttonContainer {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.closeButton {
+  flex: 1;
+  height: 48px;
+  border-radius: 18px;
+  background: #EEF1F2;
+  border: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #161C19;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.closeButton:active {
+  background: #E5E9EB;
+}
+
+.applyButton {
+  flex: 1;
+  height: 48px;
+  border-radius: 18px;
+  background: #161C19;
+  border: none;
+  font-family: 'Onest', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.applyButton:active {
+  background: #2A322E;
+}
+

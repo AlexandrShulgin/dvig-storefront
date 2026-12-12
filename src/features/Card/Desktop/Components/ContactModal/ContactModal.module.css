@@ -1,0 +1,287 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(17, 24, 39, 0.7);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 9999;
+  padding-top: 198px;
+  transition: opacity 0.25s ease-in, visibility 0.25s ease-in, transform 0.25s ease-in;
+  animation: overlayFadeIn 0.25s ease-in forwards;
+}
+
+.overlay.closing {
+  animation: overlayFadeOut 0.25s ease-in forwards;
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlayFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 1300px) {
+  .overlay {
+    padding-top: 227px;
+  }
+}
+
+.modal {
+  background: white;
+  border-radius: 8px;
+  width: 430px;
+  height: 341px;
+  position: relative;
+  padding: 25px;
+  animation-name: modalSlideIn;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+.modal.closing {
+  animation-name: modalSlideOut;
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px);
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6B7280;
+  transition: color 0.2s;
+}
+
+.closeButton:hover {
+  color: #111827;
+}
+
+.header {
+  display: flex;
+  gap: 15px;
+  height: 95px;
+  border-bottom: 1px solid #D1D5DB;
+  margin-bottom: 25px;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: fit-content;
+  gap: 15px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #F59E0B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarImage {
+  font-size: 32px;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.city {
+  font-size: 14px;
+  color: #6B7280;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contactsLabel {
+  font-size: 14px;
+  color: #6B7280;
+}
+
+.phone {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111827;
+  margin-bottom: 15px;
+}
+
+.button {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  border: none;
+}
+
+.whatsappButton {
+  background: #2CB742;
+  color: white;
+}
+
+.whatsappButton:hover {
+  background: #36C14C;
+}
+
+.telegramButton {
+  background: #0088CC;
+  color: white;
+}
+
+.telegramButton:hover {
+  background: #0A92D6;
+}
+
+@media (max-width: 1024px) {
+  .overlay {
+    background: none;
+    padding-top: 0;
+    align-items: flex-end;
+    background: rgba(17, 24, 39, 0.7);
+  }
+
+  .modal {
+    width: 100%;
+    padding: 25px 15px;
+    height: fit-content;
+    padding-bottom: 105px;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .closeButton {
+    display: none;
+  }
+
+  .avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  .avatarImage {
+    font-size: 22px;
+  }
+
+  .name {
+    font-size: 16px;
+  }
+
+  .city {
+    font-size: 13px;
+  }
+
+  .contactsLabel {
+    font-size: 13px;
+  }
+
+  .phone {
+    font-size: 16px;
+  }
+
+  .header {
+    height: 70px;
+  }
+
+  .button {
+    height: 38px;
+    font-size: 13px;
+  }
+
+  .mobileClose {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 11px 5px rgba(0, 0, 0, 0.04);
+    padding: 25px 15px;
+  }
+
+  .mobileCloseButton {
+    width: 100%;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9fafb;
+    font-weight: 400;
+    font-size: 13px;
+    color: #374151;
+    border-radius: 8px;
+  }
+}

@@ -1,0 +1,113 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.iconContainer {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  background: #f0f4f8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+}
+
+.title {
+  font-family: var(--font-family-unbounded);
+  font-size: 18px;
+  font-weight: 600;
+  color: #0b1f3a;
+  margin: 0 0 8px;
+}
+
+.text {
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #667085;
+  margin: 0 0 24px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.buttonCancel,
+.buttonAllow {
+  font-family: var(--font-family);
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s ease;
+}
+
+.buttonCancel {
+  background: #f0f4f8;
+  color: #3c4c61;
+}
+
+.buttonAllow {
+  background: #3992ff;
+  color: white;
+}
+
+.buttonCancel:active,
+.buttonAllow:active {
+  opacity: 0.8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

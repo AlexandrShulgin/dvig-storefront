@@ -1,0 +1,28 @@
+.tiles {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tile {
+  min-width: 78px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tileImage {
+  width: 78px;
+  min-height: 78px;
+}
+
+.tileTitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0em;
+  text-align: center;
+  color: #0f1a2a;
+}

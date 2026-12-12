@@ -1,0 +1,238 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  z-index: 100000;
+  display: block;
+}
+
+.overlayMobile {
+  background: rgba(11, 15, 13, 0.34);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: fadeInBackdrop 0.18s ease forwards;
+}
+
+@keyframes fadeInBackdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.container {
+  position: absolute;
+  left: 10px;
+  bottom: 4px;
+  width: 180px;
+  height: 124px;
+  border-radius: 20px;
+  padding: 2px 0;
+  box-shadow: 0 0 24px -8px rgba(11, 15, 13, 0.12), 0 0 6px -1px rgba(11, 15, 13, 0.06);
+  background: #ffffff;
+  z-index: 100000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  transform-origin: bottom left;
+  animation: iosPopup 0.22s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@keyframes iosPopup {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.containerMobile {
+  position: relative;
+  left: auto;
+  bottom: auto;
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  border-radius: 28px 28px 0 0;
+  padding: 10px 16px 14px 16px;
+  padding-bottom: max(14px, env(safe-area-inset-bottom, 14px));
+  box-shadow: 0px -8px 24px -14px rgba(11, 15, 13, 0.14), 0px -2px 6px -3px rgba(11, 15, 13, 0.07);
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  transform-origin: center bottom;
+  animation: slideUpSheet 0.24s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+@keyframes slideUpSheet {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.handle {
+  display: block;
+  width: 38px;
+  height: 4px;
+  border-radius: 9999px;
+  background: #E1E6E3;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 40px;
+  padding: 0 18px;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  box-sizing: border-box;
+}
+
+.item:first-child {
+  margin-top: -2px;
+  height: 42px;
+  padding-top: 2px;
+}
+
+.item:last-child {
+  margin-bottom: -2px;
+  height: 42px;
+  padding-bottom: 2px;
+}
+
+.item:only-child {
+  margin-top: -2px;
+  margin-bottom: -2px;
+  height: 44px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.item:hover {
+  background-color: #F4F5F5;
+}
+
+.item:active {
+  background-color: #E7E9E8;
+}
+
+.containerMobile .item {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  background: transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.containerMobile .item:active,
+.containerMobile .item:hover {
+  background: transparent;
+  transform: none;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.label {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .overlay {
+    background: rgba(11, 15, 13, 0.34);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    animation: fadeInBackdrop 0.18s ease forwards;
+  }
+
+  .container {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    border-radius: 28px 28px 0 0;
+    padding: 10px 16px 14px 16px;
+    padding-bottom: max(14px, env(safe-area-inset-bottom, 14px));
+    box-shadow: 0px -8px 24px -14px rgba(11, 15, 13, 0.14), 0px -2px 6px -3px rgba(11, 15, 13, 0.07);
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    transform-origin: center bottom;
+    animation: slideUpSheet 0.24s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  }
+
+  .handle {
+    display: block;
+    width: 38px;
+    height: 4px;
+    border-radius: 9999px;
+    background: #E1E6E3;
+    margin: 0 auto;
+    flex-shrink: 0;
+  }
+
+  .item {
+    width: 100%;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .item:active,
+  .item:hover {
+    background: transparent;
+    transform: none;
+  }
+}

@@ -1,0 +1,345 @@
+.headerSearchContainer {
+  position: relative;
+  width: 100%;
+}
+
+.topBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 544px;
+  height: 40px;
+  margin-left: 8px;
+  background: #f1f4f8;
+  border: 1px solid #111827;
+  border-radius: 12px;
+  padding: 0 12px;
+}
+
+.isAnimating {
+  overflow: hidden;
+}
+
+.inputWrapper {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.isAnimating .backButton,
+.isAnimating .separator {
+  opacity: 0;
+  animation: fadeIn 0.3s ease-out 0.4s forwards;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 101;
+  margin-left: 4px;
+}
+
+.separator {
+  width: 1px;
+  height: 20px;
+  background-color: #dce3ec;
+  margin-right: 6px;
+  margin-left: 7px;
+}
+
+.headerSearch {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 0 0 32px;
+  background: transparent;
+  border: none;
+  color: #111827;
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  z-index: 100;
+}
+
+.isAnimating .headerSearch {
+  caret-color: transparent;
+  animation: showCaret 0s forwards 0.5s;
+}
+
+.isAnimating .headerSearch::placeholder {
+  color: transparent;
+  animation: fadeInPlaceholderDelayed 0.2s ease-out 0.3s forwards;
+}
+
+@keyframes showCaret {
+  to {
+    caret-color: #111827;
+  }
+}
+
+.slidingCityText {
+  position: absolute;
+  left: 32px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 101;
+  display: flex;
+  align-items: center;
+  transform: translateX(380px);
+  animation: slideOnly 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.cityText {
+  color: #111827;
+  animation: fadeOutEarly 0.5s ease-out forwards;
+}
+
+.placeholderText {
+  position: absolute;
+  left: 0;
+  color: #98a2b3;
+  opacity: 0;
+  animation: fadeInEarly 0.5s ease-out forwards;
+}
+
+.searchIconLeft {
+  position: absolute;
+  left: 56px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111827;
+  z-index: 101;
+  pointer-events: none;
+}
+
+.partsPlaceholder {
+  position: absolute;
+  left: -14px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: #98a2b3;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 101;
+  animation: cropPlaceholder 0.5s ease-in forwards;
+}
+
+.isAnimating .searchIconLeft {
+  animation: slideIcon 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.headerSearch::placeholder {
+  color: #98a2b3;
+}
+
+.headerSearch:focus {
+  outline: none;
+}
+
+.clearButton {
+  position: absolute;
+  right: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  z-index: 101;
+  padding: 0;
+}
+
+.backButton:hover svg path {
+  stroke: #667085;
+}
+
+.searchResultsArea {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 17px;
+  z-index: 102;
+  opacity: 0;
+  animation: fadeIn 0.3s ease-out 0.4s forwards;
+}
+
+.historySection,
+.resultsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sectionTitle {
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #667085;
+}
+
+.resultsList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.resultItem {
+  border-radius: 8px;
+  padding: 6px 16px;
+  height: auto;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  cursor: pointer;
+}
+
+.resultItem:hover {
+  background: #f7f8fb;
+}
+
+.itemClickArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.itemName {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #111827;
+}
+
+.itemName strong {
+  font-weight: 700;
+  color: #111827;
+}
+
+.itemSubName {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 123%;
+  color: #667085;
+}
+
+.noResults {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 143%;
+  color: #667085;
+}
+
+.spinnerWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+@keyframes slideIcon {
+  from {
+    transform: translate(380px, -50%);
+  }
+
+  to {
+    transform: translate(0, -50%);
+  }
+}
+
+@keyframes slideOnly {
+  0% {
+    transform: translateX(380px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes cropPlaceholder {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+
+  to {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@keyframes fadeOutEarly {
+  0% {
+    opacity: 1;
+  }
+
+  15% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInEarly {
+  0% {
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInPlaceholderDelayed {
+  from {
+    color: transparent;
+  }
+
+  to {
+    color: #98a2b3;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

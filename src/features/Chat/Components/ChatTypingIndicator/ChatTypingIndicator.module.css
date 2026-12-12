@@ -1,0 +1,90 @@
+.typingContainer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 20px;
+  line-height: 20px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.typingSvg {
+  display: block;
+  width: 19px;
+  height: 8px;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.dot1 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dot1Wave 1.2s infinite ease-in-out;
+}
+
+.dot2 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dot2Wave 1.2s infinite ease-in-out;
+}
+
+.dot3 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dot3Wave 1.2s infinite ease-in-out;
+}
+
+@keyframes dot1Wave {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+  33.33% {
+    opacity: 0.24;
+    transform: scale(1);
+  }
+  66.67% {
+    opacity: 0.24;
+    transform: scale(1);
+  }
+}
+
+@keyframes dot2Wave {
+  0%, 100% {
+    opacity: 0.52;
+    transform: scale(1);
+  }
+  33.33% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+  66.67% {
+    opacity: 0.52;
+    transform: scale(1);
+  }
+}
+
+@keyframes dot3Wave {
+  0%, 100% {
+    opacity: 0.24;
+    transform: scale(1);
+  }
+  33.33% {
+    opacity: 0.52;
+    transform: scale(1);
+  }
+  66.67% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+.typingText {
+  font-family: var(--font-onest, 'Onest', -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #5E686C;
+  white-space: nowrap;
+}
+

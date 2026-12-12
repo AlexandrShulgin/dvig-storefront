@@ -1,0 +1,145 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(11, 31, 58, 0.18);
+  z-index: 100010;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-radius: 18px;
+  padding: 24px 22px;
+  width: 285px;
+  height: 533px;
+  box-shadow: 0 2px 6px 0 rgba(7, 20, 38, 0.1), 0 14px 40px 0 rgba(7, 20, 38, 0.14);
+  background: #fff;
+  z-index: 100011;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.user {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.userIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #E5E7EB;
+  object-fit: cover;
+}
+
+.userName {
+  font-weight: 500;
+  font-size: 16px;
+  color: #0b1f3a;
+  margin-top: 12px;
+}
+
+.editProfile {
+  font-weight: 400;
+  font-size: 12px;
+  color: #717d8d;
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+.editProfile:hover {
+  color: #F55815;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  color: #717D8D;
+  margin-bottom: 17px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  color: #0B1F3A;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.item:hover {
+  color: #F55815;
+}
+
+.badge {
+  margin-left: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 400;
+  color: #fff;
+  background-color: #F55815;
+  padding-bottom: 1px;
+}
+
+.exitSection {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.exitItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  color: #0B1F3A;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.exitItem:hover {
+  color: #F55815;
+}
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  .editProfile:hover {
+    color: var(--text-hover-color);
+  }
+
+  .item:hover {
+    color: var(--text-hover-color);
+  }
+
+  .exitItem:hover {
+    color: var(--text-hover-color);
+  }
+}

@@ -1,0 +1,276 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 76px;
+  padding: 0 20px;
+  background-color: #FFFFFF;
+  border-bottom: none;
+  box-shadow: 0 8px 24px -14px rgba(11, 15, 13, 0.14), 0 2px 6px -3px rgba(11, 15, 13, 0.07);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 5;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.avatarWrapper {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.avatarPlaceholder {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background-color: #F4F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orderBadge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #6155F5;
+  border: 1.5px solid #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.name {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #161C19;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.greenDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background-color: #22C55E;
+  flex-shrink: 0;
+}
+
+.status {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #7A8580;
+}
+
+.subtitleWrapper {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  height: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.subtitle {
+  font-family: var(--font-onest), sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #161C19;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  width: 100%;
+}
+
+.productTitle {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.productExtraCount,
+.productPrice {
+  flex-shrink: 0;
+  white-space: pre;
+}
+
+.supportSubtitle {
+  color: #7A8580;
+}
+
+.typingSubtitle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 18px;
+  width: 100%;
+  min-width: 0;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.settingsWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dotsButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #161C19;
+  transition: background-color 0.15s ease;
+  padding: 0;
+}
+
+.dotsButton:hover,
+.dotsButton.active {
+  background-color: #EEF1F2;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  animation: fadeIn 0.15s ease-out;
+}
+
+.modalCard {
+  background: #FFFFFF;
+  border-radius: 20px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  padding: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  animation: scaleIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modalTitle {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #161C19;
+  margin: 0 0 8px 0;
+}
+
+.modalDescription {
+  font-family: var(--font-onest), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #5E686C;
+  margin: 0 0 20px 0;
+}
+
+.modalButtonsRow {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.modalCancelBtn {
+  flex: 1;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #F4F5F5;
+  color: #161C19;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.modalCancelBtn:hover {
+  background-color: #EAEAEA;
+}
+
+.modalDeleteBtn {
+  flex: 1;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #FF3B30;
+  color: #FFFFFF;
+  font-family: var(--font-onest), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.modalDeleteBtn:hover {
+  background-color: #E0352B;
+}
+

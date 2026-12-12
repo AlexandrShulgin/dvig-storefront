@@ -1,0 +1,196 @@
+.groupCard {
+  background-color: #FFFFFF;
+  border-radius: 28px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow: clip;
+  overflow-x: clip;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.avatarWrapper {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  background-color: #F4F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.avatarImg {
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.verifiedBadge {
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  width: 14px;
+  height: 14px;
+  z-index: 1;
+}
+
+.sellerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.sellerNameRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 20px;
+}
+
+.sellerName {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #161C19;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 18px;
+}
+
+.starIcon {
+  width: 13px;
+  height: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ratingValue {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #161C19;
+}
+
+.reviewsCount {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #7A8580;
+}
+
+.ratingNoScore {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #7A8580;
+}
+
+.subtitle {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #5E686C;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+  overflow: hidden;
+  overflow: clip;
+  overflow-x: clip;
+}
+
+.orderBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.orderSummaryLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.orderCountLabel {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #7A8580;
+}
+
+.orderTotalPrice {
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 26px;
+  color: #161C19;
+}
+
+.checkoutBtn {
+  height: 44px;
+  border-radius: 16px;
+  padding: 0 48px;
+  background-color: #161C19;
+  border: none;
+  font-family: 'Onest', var(--font-family), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.checkoutBtn:active {
+  opacity: 0.85;
+}
+
+.checkoutBtnDisabled {
+  background-color: #AEB8BC;
+  cursor: not-allowed;
+}
+
+.checkoutBtnDisabled:active {
+  opacity: 1;
+}
+@media (min-width: 1025px) {
+  .groupCard { border: 1px solid #E1E6E3; border-radius: 24px; padding: 20px; }
+  .itemsList { padding: 0; }
+  .orderBar { display: none; }
+}
